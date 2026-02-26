@@ -1,0 +1,6002 @@
+[
+  {
+    "question": "Who is the most famous coach in Packers history?",
+    "options": [
+      "Vince Lombardi",
+      "Mike Holmgren",
+      "Curly Lambeau",
+      "Mike McCarthy"
+    ],
+    "answer": "Vince Lombardi",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Super Bowl trophy is named after which Packers coach?",
+    "options": [
+      "Vince Lombardi",
+      "Curly Lambeau",
+      "Mike Holmgren",
+      "Bart Starr"
+    ],
+    "answer": "Vince Lombardi",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who founded the Green Bay Packers in 1919?",
+    "options": [
+      "Curly Lambeau",
+      "Vince Lombardi",
+      "George Calhoun",
+      "Earl Lambeau"
+    ],
+    "answer": "Curly Lambeau",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers are unique in the NFL because they are what?",
+    "options": [
+      "Community-owned",
+      "The oldest team",
+      "The smallest market team",
+      "All of the above"
+    ],
+    "answer": "Community-owned",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What year were the Packers founded?",
+    "options": [
+      "1919",
+      "1920",
+      "1921",
+      "1918"
+    ],
+    "answer": "1919",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the name of the Packers' home stadium?",
+    "options": [
+      "Lambeau Field",
+      "Frozen Tundra Stadium",
+      "Titletown Field",
+      "City Stadium"
+    ],
+    "answer": "Lambeau Field",
+    "category": "Stadiums",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Lambeau Field is nicknamed what?",
+    "options": [
+      "The Frozen Tundra",
+      "The Icebox",
+      "The Cheese House",
+      "The Tundra Dome"
+    ],
+    "answer": "The Frozen Tundra",
+    "category": "Stadiums",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Packers QB wore #4 for 16 seasons?",
+    "options": [
+      "Brett Favre",
+      "Aaron Rodgers",
+      "Bart Starr",
+      "Don Majkowski"
+    ],
+    "answer": "Brett Favre",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Packers QB wore #12 and won 4 NFL MVPs?",
+    "options": [
+      "Aaron Rodgers",
+      "Brett Favre",
+      "Bart Starr",
+      "Lynn Dickey"
+    ],
+    "answer": "Aaron Rodgers",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who was the Packers' QB who won the first two Super Bowls?",
+    "options": [
+      "Bart Starr",
+      "Brett Favre",
+      "Aaron Rodgers",
+      "Curly Lambeau"
+    ],
+    "answer": "Bart Starr",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Packers won Super Bowl I against which team?",
+    "options": [
+      "Kansas City Chiefs",
+      "Oakland Raiders",
+      "New York Jets",
+      "Baltimore Colts"
+    ],
+    "answer": "Kansas City Chiefs",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Packers won Super Bowl II against which team?",
+    "options": [
+      "Oakland Raiders",
+      "Kansas City Chiefs",
+      "New York Jets",
+      "Baltimore Colts"
+    ],
+    "answer": "Oakland Raiders",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Packers won Super Bowl XXXI against which team?",
+    "options": [
+      "New England Patriots",
+      "Dallas Cowboys",
+      "San Francisco 49ers",
+      "Carolina Panthers"
+    ],
+    "answer": "New England Patriots",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Packers won Super Bowl XLV against which team?",
+    "options": [
+      "Pittsburgh Steelers",
+      "New England Patriots",
+      "Indianapolis Colts",
+      "Baltimore Ravens"
+    ],
+    "answer": "Pittsburgh Steelers",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who was named MVP of Super Bowl XXXI?",
+    "options": [
+      "Desmond Howard",
+      "Brett Favre",
+      "Reggie White",
+      "Antonio Freeman"
+    ],
+    "answer": "Desmond Howard",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was named MVP of Super Bowl XLV?",
+    "options": [
+      "Aaron Rodgers",
+      "Clay Matthews",
+      "Charles Woodson",
+      "Nick Collins"
+    ],
+    "answer": "Aaron Rodgers",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who was named MVP of Super Bowl I?",
+    "options": [
+      "Bart Starr",
+      "Paul Hornung",
+      "Jim Taylor",
+      "Ray Nitschke"
+    ],
+    "answer": "Bart Starr",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was named MVP of Super Bowl II?",
+    "options": [
+      "Bart Starr",
+      "Ray Nitschke",
+      "Herb Adderley",
+      "Jerry Kramer"
+    ],
+    "answer": "Bart Starr",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Super Bowl XXXII, the Packers lost to which team?",
+    "options": [
+      "Denver Broncos",
+      "Atlanta Falcons",
+      "San Francisco 49ers",
+      "Dallas Cowboys"
+    ],
+    "answer": "Denver Broncos",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was the final score of Super Bowl XXXII?",
+    "options": [
+      "31-24",
+      "24-21",
+      "34-31",
+      "28-24"
+    ],
+    "answer": "31-24",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Broncos RB scored the game-winning TD in Super Bowl XXXII?",
+    "options": [
+      "Terrell Davis",
+      "John Elway",
+      "Shannon Sharpe",
+      "Howard Griffith"
+    ],
+    "answer": "Terrell Davis",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers have won how many Super Bowls?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "answer": "4",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Including pre-Super Bowl titles, how many NFL championships have the Packers won?",
+    "options": [
+      "13",
+      "10",
+      "9",
+      "15"
+    ],
+    "answer": "13",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The famous 'Ice Bowl' was the 1967 NFL Championship Game played between the Packers and whom?",
+    "options": [
+      "Dallas Cowboys",
+      "Cleveland Browns",
+      "Los Angeles Rams",
+      "Baltimore Colts"
+    ],
+    "answer": "Dallas Cowboys",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was the temperature at kickoff of the Ice Bowl?",
+    "options": [
+      "-13\u00b0F",
+      "-20\u00b0F",
+      "-5\u00b0F",
+      "0\u00b0F"
+    ],
+    "answer": "-13\u00b0F",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who scored the game-winning touchdown in the Ice Bowl?",
+    "options": [
+      "Bart Starr",
+      "Donny Anderson",
+      "Jim Taylor",
+      "Paul Hornung"
+    ],
+    "answer": "Bart Starr",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Ice Bowl winning play was a QB sneak. Who was the blocker who made the key block?",
+    "options": [
+      "Jerry Kramer",
+      "Forrest Gregg",
+      "Bob Skoronski",
+      "Fuzzy Thurston"
+    ],
+    "answer": "Jerry Kramer",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was the final score of the Ice Bowl?",
+    "options": [
+      "21-17",
+      "17-14",
+      "24-21",
+      "20-17"
+    ],
+    "answer": "21-17",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What year was the Ice Bowl played?",
+    "options": [
+      "1967",
+      "1966",
+      "1968",
+      "1965"
+    ],
+    "answer": "1967",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The 'Lambeau Leap' celebration was started by which player?",
+    "options": [
+      "LeRoy Butler",
+      "Robert Brooks",
+      "Sterling Sharpe",
+      "Brett Favre"
+    ],
+    "answer": "LeRoy Butler",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In what year did the first Lambeau Leap occur?",
+    "options": [
+      "1993",
+      "1992",
+      "1994",
+      "1995"
+    ],
+    "answer": "1993",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers receiver caught the ball and lateraled to LeRoy Butler for the first Lambeau Leap?",
+    "options": [
+      "Reggie White",
+      "Robert Brooks",
+      "Sterling Sharpe",
+      "Mark Clayton"
+    ],
+    "answer": "Reggie White",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Green Bay is known as what?",
+    "options": [
+      "Titletown USA",
+      "Cheesetown",
+      "Football City",
+      "Pack City"
+    ],
+    "answer": "Titletown USA",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What are Packers fans commonly called?",
+    "options": [
+      "Cheeseheads",
+      "Packerbackers",
+      "Green Bayers",
+      "Title Towners"
+    ],
+    "answer": "Cheeseheads",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Packers play in which division?",
+    "options": [
+      "NFC North",
+      "NFC East",
+      "NFC West",
+      "AFC North"
+    ],
+    "answer": "NFC North",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which team is NOT in the Packers' division?",
+    "options": [
+      "Dallas Cowboys",
+      "Chicago Bears",
+      "Minnesota Vikings",
+      "Detroit Lions"
+    ],
+    "answer": "Dallas Cowboys",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Packers' biggest rivalry is with which team?",
+    "options": [
+      "Chicago Bears",
+      "Minnesota Vikings",
+      "Detroit Lions",
+      "Dallas Cowboys"
+    ],
+    "answer": "Chicago Bears",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Packers-Bears rivalry is the oldest in the NFL, dating back to what year?",
+    "options": [
+      "1921",
+      "1920",
+      "1922",
+      "1919"
+    ],
+    "answer": "1921",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What are the Packers' official team colors?",
+    "options": [
+      "Green and gold",
+      "Green and yellow",
+      "Green, gold, and white",
+      "Green and white"
+    ],
+    "answer": "Green and gold",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The 'G' on the Packers helmet stands for what?",
+    "options": [
+      "Green Bay",
+      "Greatness",
+      "Packers",
+      "Glory"
+    ],
+    "answer": "Green Bay",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Vince Lombardi coached the Packers from 1959 to what year?",
+    "options": [
+      "1967",
+      "1968",
+      "1966",
+      "1969"
+    ],
+    "answer": "1967",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Vince Lombardi's record as Packers head coach was approximately what?",
+    "options": [
+      "98-30-4",
+      "89-29-4",
+      "105-35-6",
+      "92-28-2"
+    ],
+    "answer": "98-30-4",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many NFL Championships did Vince Lombardi win with the Packers?",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "answer": "5",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Curly Lambeau coached the Packers from 1919 to what year?",
+    "options": [
+      "1949",
+      "1950",
+      "1947",
+      "1951"
+    ],
+    "answer": "1949",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many NFL Championships did Curly Lambeau win?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "answer": "6",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Mike Holmgren coached the Packers from 1992 to what year?",
+    "options": [
+      "1998",
+      "1999",
+      "1997",
+      "2000"
+    ],
+    "answer": "1998",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Mike Holmgren left the Packers to coach which team?",
+    "options": [
+      "Seattle Seahawks",
+      "Cleveland Browns",
+      "San Francisco 49ers",
+      "Oakland Raiders"
+    ],
+    "answer": "Seattle Seahawks",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Mike McCarthy coached the Packers from 2006 to what year?",
+    "options": [
+      "2018",
+      "2017",
+      "2019",
+      "2016"
+    ],
+    "answer": "2018",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Matt LaFleur became Packers head coach in what year?",
+    "options": [
+      "2019",
+      "2020",
+      "2018",
+      "2021"
+    ],
+    "answer": "2019",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Brett Favre won how many consecutive NFL MVP awards?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": "3",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Brett Favre won MVP in which three consecutive years?",
+    "options": [
+      "1995-1997",
+      "1996-1998",
+      "1994-1996",
+      "1997-1999"
+    ],
+    "answer": "1995-1997",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Brett Favre's famous streak of consecutive starts lasted how many games?",
+    "options": [
+      "297",
+      "275",
+      "310",
+      "250"
+    ],
+    "answer": "297",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Brett Favre threw for how many career touchdowns?",
+    "options": [
+      "508",
+      "475",
+      "520",
+      "490"
+    ],
+    "answer": "508",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Brett Favre also holds the NFL record for most career what?",
+    "options": [
+      "Interceptions",
+      "Consecutive starts",
+      "Passing yards",
+      "Fumbles"
+    ],
+    "answer": "Interceptions",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many career interceptions did Brett Favre throw?",
+    "options": [
+      "336",
+      "310",
+      "350",
+      "298"
+    ],
+    "answer": "336",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Aaron Rodgers was drafted in what year?",
+    "options": [
+      "2005",
+      "2004",
+      "2006",
+      "2003"
+    ],
+    "answer": "2005",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Aaron Rodgers was drafted with what overall pick?",
+    "options": [
+      "24th",
+      "22nd",
+      "26th",
+      "20th"
+    ],
+    "answer": "24th",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Aaron Rodgers attended which college?",
+    "options": [
+      "Cal (UC Berkeley)",
+      "Stanford",
+      "UCLA",
+      "Oregon"
+    ],
+    "answer": "Cal (UC Berkeley)",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many NFL MVP awards did Aaron Rodgers win?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "answer": "4",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Aaron Rodgers won back-to-back MVPs in which years?",
+    "options": [
+      "2020-2021",
+      "2011-2012",
+      "2014-2015",
+      "2019-2020"
+    ],
+    "answer": "2020-2021",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Aaron Rodgers' 2011 season passer rating was a then-record at what?",
+    "options": [
+      "122.5",
+      "118.3",
+      "126.0",
+      "115.8"
+    ],
+    "answer": "122.5",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who replaced Aaron Rodgers as the Packers' starting QB?",
+    "options": [
+      "Jordan Love",
+      "Tim Boyle",
+      "Kurt Benkert",
+      "Danny Etling"
+    ],
+    "answer": "Jordan Love",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Jordan Love was drafted in what year?",
+    "options": [
+      "2020",
+      "2021",
+      "2019",
+      "2022"
+    ],
+    "answer": "2020",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Jordan Love was drafted in what round?",
+    "options": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+    ],
+    "answer": "1st",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Aaron Rodgers was traded to which team in 2023?",
+    "options": [
+      "New York Jets",
+      "New England Patriots",
+      "Miami Dolphins",
+      "Las Vegas Raiders"
+    ],
+    "answer": "New York Jets",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Don Hutson was a legendary Packers receiver who played from 1935 to what year?",
+    "options": [
+      "1945",
+      "1943",
+      "1947",
+      "1941"
+    ],
+    "answer": "1945",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Don Hutson held the NFL receiving touchdown record for how many years?",
+    "options": [
+      "44",
+      "30",
+      "50",
+      "25"
+    ],
+    "answer": "44",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Don Hutson is credited with inventing what?",
+    "options": [
+      "Modern pass routes",
+      "The forward pass",
+      "Zone defense",
+      "The nickel defense"
+    ],
+    "answer": "Modern pass routes",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Ray Nitschke played which position for the Packers?",
+    "options": [
+      "Middle linebacker",
+      "Defensive end",
+      "Safety",
+      "Outside linebacker"
+    ],
+    "answer": "Middle linebacker",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What number did Ray Nitschke wear?",
+    "options": [
+      "66",
+      "55",
+      "56",
+      "70"
+    ],
+    "answer": "66",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Paul Hornung was known by what nickname?",
+    "options": [
+      "The Golden Boy",
+      "The Blonde Bomber",
+      "Mr. Touchdown",
+      "The Halfback"
+    ],
+    "answer": "The Golden Boy",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Paul Hornung won the Heisman Trophy playing for which college?",
+    "options": [
+      "Notre Dame",
+      "USC",
+      "Ohio State",
+      "Michigan"
+    ],
+    "answer": "Notre Dame",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Paul Hornung was suspended for the 1963 season for what?",
+    "options": [
+      "Gambling",
+      "Substance abuse",
+      "Personal conduct",
+      "He wasn't suspended"
+    ],
+    "answer": "Gambling",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jim Taylor was a dominant RB for the Packers in the 1960s. What number did he wear?",
+    "options": [
+      "31",
+      "32",
+      "33",
+      "30"
+    ],
+    "answer": "31",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Reggie White played for the Packers from 1993 to what year?",
+    "options": [
+      "1998",
+      "1997",
+      "1999",
+      "2000"
+    ],
+    "answer": "1998",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Reggie White had how many sacks in his Packers career?",
+    "options": [
+      "68.5",
+      "75",
+      "80",
+      "60"
+    ],
+    "answer": "68.5",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Charles Woodson won Defensive Player of the Year with the Packers in what year?",
+    "options": [
+      "2009",
+      "2010",
+      "2008",
+      "2011"
+    ],
+    "answer": "2009",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Charles Woodson intercepted how many passes in 2009?",
+    "options": [
+      "9",
+      "7",
+      "11",
+      "6"
+    ],
+    "answer": "9",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Davante Adams played for the Packers from 2014 to what year?",
+    "options": [
+      "2021",
+      "2022",
+      "2020",
+      "2023"
+    ],
+    "answer": "2021",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Davante Adams was traded to which team?",
+    "options": [
+      "Las Vegas Raiders",
+      "New York Jets",
+      "Buffalo Bills",
+      "Miami Dolphins"
+    ],
+    "answer": "Las Vegas Raiders",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Jordy Nelson played for the Packers from 2008 to what year?",
+    "options": [
+      "2017",
+      "2018",
+      "2016",
+      "2019"
+    ],
+    "answer": "2017",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Jordy Nelson attended which college?",
+    "options": [
+      "Kansas State",
+      "Nebraska",
+      "Iowa",
+      "Iowa State"
+    ],
+    "answer": "Kansas State",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers WR wore #87 and was a fan favorite known for his TD celebrations?",
+    "options": [
+      "Jordy Nelson",
+      "Donald Driver",
+      "Robert Brooks",
+      "James Jones"
+    ],
+    "answer": "Jordy Nelson",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Donald Driver played for the Packers from 1999 to what year?",
+    "options": [
+      "2012",
+      "2011",
+      "2013",
+      "2010"
+    ],
+    "answer": "2012",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Donald Driver holds the Packers' all-time record for what?",
+    "options": [
+      "Receiving yards",
+      "Receptions",
+      "Touchdowns",
+      "Games played"
+    ],
+    "answer": "Receiving yards",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many receiving yards did Donald Driver accumulate as a Packer?",
+    "options": [
+      "10,137",
+      "9,500",
+      "8,800",
+      "11,000"
+    ],
+    "answer": "10,137",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Donald Driver won which TV competition?",
+    "options": [
+      "Dancing with the Stars",
+      "American Ninja Warrior",
+      "The Amazing Race",
+      "Celebrity Jeopardy"
+    ],
+    "answer": "Dancing with the Stars",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Sterling Sharpe's career was cut short by what injury?",
+    "options": [
+      "Neck injury",
+      "Torn ACL",
+      "Broken back",
+      "Shoulder injury"
+    ],
+    "answer": "Neck injury",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Sterling Sharpe's brother Shannon Sharpe played for which teams?",
+    "options": [
+      "Denver Broncos and Baltimore Ravens",
+      "Denver Broncos only",
+      "Green Bay Packers",
+      "Denver and Green Bay"
+    ],
+    "answer": "Denver Broncos and Baltimore Ravens",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Sterling Sharpe led the NFL in receptions how many times?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": "3",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Clay Matthews III played for the Packers from 2009 to what year?",
+    "options": [
+      "2018",
+      "2017",
+      "2019",
+      "2016"
+    ],
+    "answer": "2018",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Clay Matthews III's father and grandfather also played in the NFL. True or false?",
+    "options": [
+      "True",
+      "False",
+      "Only his father",
+      "Only his grandfather"
+    ],
+    "answer": "True",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Packers safety started the Lambeau Leap and was inducted into the Hall of Fame?",
+    "options": [
+      "LeRoy Butler",
+      "Nick Collins",
+      "Darren Sharper",
+      "Eugene Robinson"
+    ],
+    "answer": "LeRoy Butler",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Nick Collins' career was ended by what type of injury?",
+    "options": [
+      "Neck injury",
+      "Torn ACL",
+      "Broken leg",
+      "Concussion"
+    ],
+    "answer": "Neck injury",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Nick Collins had a pick-six in Super Bowl XLV. How many yards was the return?",
+    "options": [
+      "37",
+      "45",
+      "75",
+      "55"
+    ],
+    "answer": "37",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Desmond Howard's Super Bowl XXXI performance included a 99-yard kickoff return for a TD. True or false?",
+    "options": [
+      "True",
+      "False",
+      "It was 92 yards",
+      "It was 85 yards"
+    ],
+    "answer": "True",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was the final score of Super Bowl XXXI?",
+    "options": [
+      "35-21",
+      "31-24",
+      "38-27",
+      "28-21"
+    ],
+    "answer": "35-21",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Brett Favre threw how many TD passes in Super Bowl XXXI?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": "2",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was the final score of Super Bowl XLV?",
+    "options": [
+      "31-25",
+      "28-25",
+      "35-25",
+      "31-28"
+    ],
+    "answer": "31-25",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Aaron Rodgers threw how many TD passes in Super Bowl XLV?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": "3",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Packers CB had a pick-six in Super Bowl XLV?",
+    "options": [
+      "Nick Collins",
+      "Charles Woodson",
+      "Tramon Williams",
+      "Sam Shields"
+    ],
+    "answer": "Nick Collins",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Charles Woodson broke his collarbone during which Super Bowl?",
+    "options": [
+      "Super Bowl XLV",
+      "Super Bowl XXXI",
+      "Super Bowl XXXII",
+      "He never broke his collarbone in a SB"
+    ],
+    "answer": "Super Bowl XLV",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was the final score of Super Bowl I?",
+    "options": [
+      "35-10",
+      "31-10",
+      "28-14",
+      "35-14"
+    ],
+    "answer": "35-10",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was the final score of Super Bowl II?",
+    "options": [
+      "33-14",
+      "35-10",
+      "28-14",
+      "31-17"
+    ],
+    "answer": "33-14",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers lost the 2007 NFC Championship to which team?",
+    "options": [
+      "New York Giants",
+      "Dallas Cowboys",
+      "Seattle Seahawks",
+      "Chicago Bears"
+    ],
+    "answer": "New York Giants",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers lost the 2014 NFC Championship to which team?",
+    "options": [
+      "Seattle Seahawks",
+      "San Francisco 49ers",
+      "Atlanta Falcons",
+      "Dallas Cowboys"
+    ],
+    "answer": "Seattle Seahawks",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The 2014 NFC Championship collapse saw the Packers blow a lead of how many points?",
+    "options": [
+      "16",
+      "12",
+      "19",
+      "14"
+    ],
+    "answer": "19",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Brandon Bostick's dropped onside kick in the 2014 NFC Championship became infamous. What position did he play?",
+    "options": [
+      "Tight end",
+      "Wide receiver",
+      "Running back",
+      "Linebacker"
+    ],
+    "answer": "Tight end",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers lost the 2016 NFC Championship to which team?",
+    "options": [
+      "Atlanta Falcons",
+      "Dallas Cowboys",
+      "Seattle Seahawks",
+      "Carolina Panthers"
+    ],
+    "answer": "Atlanta Falcons",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers lost the 2019 NFC Championship to which team?",
+    "options": [
+      "San Francisco 49ers",
+      "Seattle Seahawks",
+      "Los Angeles Rams",
+      "Tampa Bay Buccaneers"
+    ],
+    "answer": "San Francisco 49ers",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers lost the 2020 NFC Championship to which team and QB?",
+    "options": [
+      "Tampa Bay Buccaneers (Tom Brady)",
+      "San Francisco 49ers (Jimmy Garoppolo)",
+      "Los Angeles Rams (Jared Goff)",
+      "New Orleans Saints (Drew Brees)"
+    ],
+    "answer": "Tampa Bay Buccaneers (Tom Brady)",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Lambeau Field was originally called what?",
+    "options": [
+      "City Stadium",
+      "Green Bay Stadium",
+      "Packers Field",
+      "New City Stadium"
+    ],
+    "answer": "City Stadium",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Lambeau Field was renamed from City Stadium in what year?",
+    "options": [
+      "1965",
+      "1963",
+      "1967",
+      "1970"
+    ],
+    "answer": "1965",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the seating capacity of Lambeau Field?",
+    "options": [
+      "81,441",
+      "78,000",
+      "75,000",
+      "85,000"
+    ],
+    "answer": "81,441",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers also played home games at Milwaukee County Stadium until what year?",
+    "options": [
+      "1994",
+      "1993",
+      "1995",
+      "1992"
+    ],
+    "answer": "1994",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Lambeau Field Atrium was added in which renovation?",
+    "options": [
+      "2003",
+      "2000",
+      "2005",
+      "1999"
+    ],
+    "answer": "2003",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How much did the 2003 Lambeau Field renovation cost?",
+    "options": [
+      "$295 million",
+      "$200 million",
+      "$400 million",
+      "$150 million"
+    ],
+    "answer": "$295 million",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Lambeau Field has what type of playing surface?",
+    "options": [
+      "Heated natural grass (with underground heating)",
+      "Artificial turf",
+      "Regular natural grass",
+      "Hybrid grass"
+    ],
+    "answer": "Heated natural grass (with underground heating)",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The coldest game ever played at Lambeau Field was in what year?",
+    "options": [
+      "1967 (Ice Bowl)",
+      "2008",
+      "2014",
+      "1996"
+    ],
+    "answer": "1967 (Ice Bowl)",
+    "category": "Stadiums",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Lambeau Field is located in which state?",
+    "options": [
+      "Wisconsin",
+      "Minnesota",
+      "Michigan",
+      "Illinois"
+    ],
+    "answer": "Wisconsin",
+    "category": "Stadiums",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Green Bay is the smallest market city with an NFL team. What is its approximate population?",
+    "options": [
+      "107,000",
+      "150,000",
+      "75,000",
+      "200,000"
+    ],
+    "answer": "107,000",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Mason Crosby has been the Packers' kicker since what year?",
+    "options": [
+      "2007",
+      "2008",
+      "2006",
+      "2009"
+    ],
+    "answer": "2007",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Mason Crosby is the Packers' all-time leading scorer. True or false?",
+    "options": [
+      "True",
+      "False",
+      "Ryan Longwell is",
+      "Don Hutson is"
+    ],
+    "answer": "True",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Ahman Green holds the Packers' single-season rushing record with how many yards?",
+    "options": [
+      "1,883",
+      "1,750",
+      "1,900",
+      "1,650"
+    ],
+    "answer": "1,883",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Ahman Green played for the Packers from 2000 to what year?",
+    "options": [
+      "2006",
+      "2007",
+      "2005",
+      "2008"
+    ],
+    "answer": "2006",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers WR caught 'The Catch' to win the 1998 Wild Card game in OT vs the 49ers?",
+    "options": [
+      "Antonio Freeman",
+      "Robert Brooks",
+      "Bill Schroeder",
+      "Corey Bradford"
+    ],
+    "answer": "Antonio Freeman",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Antonio Freeman caught the famous 'Monday Night Miracle' TD while lying on the ground in what year?",
+    "options": [
+      "2000",
+      "1999",
+      "2001",
+      "1998"
+    ],
+    "answer": "2000",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Greg Jennings played for the Packers from 2006 to what year?",
+    "options": [
+      "2012",
+      "2011",
+      "2013",
+      "2010"
+    ],
+    "answer": "2012",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Greg Jennings caught a 31-yard TD pass from Rodgers in Super Bowl XLV. True or false?",
+    "options": [
+      "True - but it was a different yardage",
+      "False",
+      "True",
+      "The TD was 21 yards"
+    ],
+    "answer": "True - but it was a different yardage",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "James Jones was known for wearing what during games?",
+    "options": [
+      "A hoodie under his jersey",
+      "A visor",
+      "Gloves on only one hand",
+      "A headband"
+    ],
+    "answer": "A hoodie under his jersey",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "James Lofton played WR for the Packers from 1978 to what year?",
+    "options": [
+      "1986",
+      "1985",
+      "1987",
+      "1984"
+    ],
+    "answer": "1986",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Robert Brooks' career was cut short by a knee injury in what year?",
+    "options": [
+      "1999",
+      "1998",
+      "2000",
+      "1997"
+    ],
+    "answer": "1999",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers DT was nicknamed 'The Gravedigger'?",
+    "options": [
+      "Gilbert Brown",
+      "Santana Dotson",
+      "John Jurkovic",
+      "Cletidus Hunt"
+    ],
+    "answer": "Gilbert Brown",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Gilbert Brown weighed approximately how much during his playing days?",
+    "options": [
+      "340 pounds",
+      "300 pounds",
+      "350 pounds",
+      "320 pounds"
+    ],
+    "answer": "340 pounds",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Edgar Bennett played RB for the Packers from 1992 to what year?",
+    "options": [
+      "1996",
+      "1997",
+      "1995",
+      "1998"
+    ],
+    "answer": "1996",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Dorsey Levens had how many rushing yards in the 1997 season?",
+    "options": [
+      "1,435",
+      "1,200",
+      "1,500",
+      "1,350"
+    ],
+    "answer": "1,435",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Aaron Jones plays what position for the Packers?",
+    "options": [
+      "Running back",
+      "Wide receiver",
+      "Tight end",
+      "Fullback"
+    ],
+    "answer": "Running back",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Aaron Jones attended which college?",
+    "options": [
+      "UTEP",
+      "Texas",
+      "Texas A&M",
+      "TCU"
+    ],
+    "answer": "UTEP",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "AJ Dillon is known for what physical attribute?",
+    "options": [
+      "His massive legs/quads",
+      "His speed",
+      "His height",
+      "His arm strength"
+    ],
+    "answer": "His massive legs/quads",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "AJ Dillon attended which college?",
+    "options": [
+      "Boston College",
+      "Notre Dame",
+      "Clemson",
+      "Michigan"
+    ],
+    "answer": "Boston College",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Romeo Doubs was drafted by the Packers in what year?",
+    "options": [
+      "2022",
+      "2023",
+      "2021",
+      "2024"
+    ],
+    "answer": "2022",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Christian Watson attended which college?",
+    "options": [
+      "North Dakota State",
+      "Wisconsin",
+      "Iowa",
+      "Minnesota"
+    ],
+    "answer": "North Dakota State",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jaire Alexander plays what position?",
+    "options": [
+      "Cornerback",
+      "Safety",
+      "Linebacker",
+      "Nickel corner"
+    ],
+    "answer": "Cornerback",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Kenny Clark plays what position?",
+    "options": [
+      "Defensive tackle",
+      "Defensive end",
+      "Nose tackle",
+      "Linebacker"
+    ],
+    "answer": "Defensive tackle",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Rashan Gary plays what position?",
+    "options": [
+      "Outside linebacker",
+      "Defensive end",
+      "Defensive tackle",
+      "Inside linebacker"
+    ],
+    "answer": "Outside linebacker",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Rashan Gary attended which college?",
+    "options": [
+      "Michigan",
+      "Ohio State",
+      "Alabama",
+      "Clemson"
+    ],
+    "answer": "Michigan",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Za'Darius Smith played for the Packers from 2019 to what year?",
+    "options": [
+      "2021",
+      "2022",
+      "2020",
+      "2023"
+    ],
+    "answer": "2021",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Julius Peppers played for the Packers from 2014 to what year?",
+    "options": [
+      "2016",
+      "2017",
+      "2015",
+      "2018"
+    ],
+    "answer": "2016",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Randall Cobb played for the Packers during two stints. When was his first tenure?",
+    "options": [
+      "2011-2018",
+      "2011-2019",
+      "2010-2017",
+      "2012-2019"
+    ],
+    "answer": "2011-2018",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers player is the franchise's all-time interception leader?",
+    "options": [
+      "Bobby Dillon",
+      "Herb Adderley",
+      "LeRoy Butler",
+      "Charles Woodson"
+    ],
+    "answer": "Bobby Dillon",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Herb Adderley was a HOF cornerback for the Packers. How many Super Bowls did he play in?",
+    "options": [
+      "3 (I, II, and VI with Dallas)",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": "3 (I, II, and VI with Dallas)",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Willie Davis played DE for the Packers from 1960 to what year?",
+    "options": [
+      "1969",
+      "1968",
+      "1970",
+      "1967"
+    ],
+    "answer": "1969",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Forrest Gregg was called the 'finest player I ever coached' by which coach?",
+    "options": [
+      "Vince Lombardi",
+      "Mike Holmgren",
+      "Curly Lambeau",
+      "Phil Bengtson"
+    ],
+    "answer": "Vince Lombardi",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Bart Starr also served as Packers head coach from 1975 to what year?",
+    "options": [
+      "1983",
+      "1982",
+      "1984",
+      "1981"
+    ],
+    "answer": "1983",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Bart Starr's record as head coach was disappointing at approximately what?",
+    "options": [
+      "52-76-3",
+      "40-80-2",
+      "60-70-1",
+      "55-75-2"
+    ],
+    "answer": "52-76-3",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Lindy Infante coached the Packers from 1988 to what year?",
+    "options": [
+      "1991",
+      "1990",
+      "1992",
+      "1989"
+    ],
+    "answer": "1991",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Ray Rhodes coached the Packers for how many seasons?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": "1",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Mike Sherman coached the Packers from 2000 to what year?",
+    "options": [
+      "2005",
+      "2004",
+      "2006",
+      "2003"
+    ],
+    "answer": "2005",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Matt LaFleur's first season record with the Packers in 2019 was what?",
+    "options": [
+      "13-3",
+      "12-4",
+      "11-5",
+      "14-2"
+    ],
+    "answer": "13-3",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Matt LaFleur previously served as offensive coordinator for which team?",
+    "options": [
+      "Tennessee Titans",
+      "Los Angeles Rams",
+      "Both",
+      "San Francisco 49ers"
+    ],
+    "answer": "Tennessee Titans",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Dan Devine coached the Packers from 1971 to what year?",
+    "options": [
+      "1974",
+      "1975",
+      "1973",
+      "1976"
+    ],
+    "answer": "1974",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Phil Bengtson replaced Vince Lombardi as head coach. How many seasons did he coach?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": "3",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' worst era was the 1970s-1980s, sometimes called what?",
+    "options": [
+      "The Dark Ages",
+      "The Lost Years",
+      "The Drought",
+      "The Wilderness"
+    ],
+    "answer": "The Dark Ages",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers had their first winning season in over 20 years in what year under Holmgren?",
+    "options": [
+      "1992",
+      "1993",
+      "1994",
+      "1995"
+    ],
+    "answer": "1992",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Brett Favre's first game as a Packer starter came against which team?",
+    "options": [
+      "Cincinnati Bengals",
+      "Tampa Bay Buccaneers",
+      "Pittsburgh Steelers",
+      "Minnesota Vikings"
+    ],
+    "answer": "Cincinnati Bengals",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Brett Favre was acquired by the Packers via trade from which team?",
+    "options": [
+      "Atlanta Falcons",
+      "New York Jets",
+      "Minnesota Vikings",
+      "Cleveland Browns"
+    ],
+    "answer": "Atlanta Falcons",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In what year was Brett Favre traded to Green Bay?",
+    "options": [
+      "1992",
+      "1991",
+      "1993",
+      "1990"
+    ],
+    "answer": "1992",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Brett Favre's emotional Monday Night Football performance after his father's death was against which team?",
+    "options": [
+      "Oakland Raiders",
+      "Denver Broncos",
+      "Dallas Cowboys",
+      "Minnesota Vikings"
+    ],
+    "answer": "Oakland Raiders",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many TDs did Favre throw in that emotional game vs Oakland?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "answer": "4",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Brett Favre left the Packers in 2008 and was traded to which team?",
+    "options": [
+      "New York Jets",
+      "Minnesota Vikings",
+      "Chicago Bears",
+      "Atlanta Falcons"
+    ],
+    "answer": "New York Jets",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Brett Favre later played for the Minnesota Vikings in which years?",
+    "options": [
+      "2009-2010",
+      "2008-2009",
+      "2010-2011",
+      "2009 only"
+    ],
+    "answer": "2009-2010",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Favre's return to Lambeau Field as a Viking in 2009 saw what result?",
+    "options": [
+      "Vikings won 38-26",
+      "Packers won 21-7",
+      "Vikings won 30-23",
+      "Packers won 31-24"
+    ],
+    "answer": "Vikings won 38-26",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Aaron Rodgers sat behind Brett Favre for how many years before becoming the starter?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "answer": "3",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Aaron Rodgers' 'Hail Mary' throw against the Cardinals in the 2015 playoffs became legendary. How far was the throw?",
+    "options": [
+      "61 yards in the air",
+      "50 yards",
+      "70 yards",
+      "45 yards"
+    ],
+    "answer": "61 yards in the air",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Aaron Rodgers threw a similar Hail Mary against which team to force OT in 2015?",
+    "options": [
+      "Arizona Cardinals",
+      "Detroit Lions",
+      "Dallas Cowboys",
+      "Chicago Bears"
+    ],
+    "answer": "Arizona Cardinals",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Aaron Rodgers said 'I still own you' to fans of which team in 2021?",
+    "options": [
+      "Chicago Bears",
+      "Minnesota Vikings",
+      "Detroit Lions",
+      "Dallas Cowboys"
+    ],
+    "answer": "Chicago Bears",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Aaron Rodgers' famous 'R-E-L-A-X' comment came in what year?",
+    "options": [
+      "2014",
+      "2013",
+      "2015",
+      "2012"
+    ],
+    "answer": "2014",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers started 1-2 in 2014 before Rodgers told fans to 'relax.' What was their final record?",
+    "options": [
+      "12-4",
+      "11-5",
+      "13-3",
+      "10-6"
+    ],
+    "answer": "12-4",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jordy Nelson tore his ACL in the 2015 preseason. How many games did the Packers win that year?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "8"
+    ],
+    "answer": "10",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers WR caught 18 TDs in the 2020 season?",
+    "options": [
+      "Davante Adams",
+      "Marquez Valdes-Scantling",
+      "Allen Lazard",
+      "Randall Cobb"
+    ],
+    "answer": "Davante Adams",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Davante Adams had how many receptions in 2021?",
+    "options": [
+      "123",
+      "111",
+      "135",
+      "100"
+    ],
+    "answer": "123",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Ryan Longwell was the Packers' kicker from 1997 to what year?",
+    "options": [
+      "2005",
+      "2006",
+      "2004",
+      "2007"
+    ],
+    "answer": "2005",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' first game in Super Bowl history was Super Bowl I in what year?",
+    "options": [
+      "1967",
+      "1966",
+      "1968",
+      "1965"
+    ],
+    "answer": "1967",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Super Bowl I was played at which stadium?",
+    "options": [
+      "Los Angeles Memorial Coliseum",
+      "Orange Bowl",
+      "Rose Bowl",
+      "Tulane Stadium"
+    ],
+    "answer": "Los Angeles Memorial Coliseum",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers beat the Chiefs in Super Bowl I by how many points?",
+    "options": [
+      "25",
+      "21",
+      "14",
+      "17"
+    ],
+    "answer": "25",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Super Bowl II was played at which stadium?",
+    "options": [
+      "Orange Bowl",
+      "Los Angeles Memorial Coliseum",
+      "Rose Bowl",
+      "Tulane Stadium"
+    ],
+    "answer": "Orange Bowl",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers beat the Raiders in Super Bowl II by how many points?",
+    "options": [
+      "19",
+      "21",
+      "14",
+      "17"
+    ],
+    "answer": "19",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Super Bowl XXXI was played in which city?",
+    "options": [
+      "New Orleans",
+      "Miami",
+      "San Diego",
+      "Tampa"
+    ],
+    "answer": "New Orleans",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Super Bowl XLV was played at which stadium?",
+    "options": [
+      "Cowboys Stadium (AT&T Stadium)",
+      "Lucas Oil Stadium",
+      "Mercedes-Benz Superdome",
+      "University of Phoenix Stadium"
+    ],
+    "answer": "Cowboys Stadium (AT&T Stadium)",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers entered Super Bowl XLV as what seed?",
+    "options": [
+      "6th",
+      "1st",
+      "2nd",
+      "4th"
+    ],
+    "answer": "6th",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' 2010 Super Bowl run as a 6th seed made them the highest seed to win it. True or false?",
+    "options": [
+      "False - other 6th seeds have won",
+      "True",
+      "They were a 5th seed",
+      "They were a 4th seed"
+    ],
+    "answer": "False - other 6th seeds have won",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the 2010 NFC Divisional game, the Packers beat the #1 seed Falcons by what score?",
+    "options": [
+      "48-21",
+      "42-20",
+      "45-17",
+      "38-21"
+    ],
+    "answer": "48-21",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the 2010 NFC Championship, the Packers beat the Bears by what score?",
+    "options": [
+      "21-14",
+      "24-14",
+      "28-17",
+      "31-21"
+    ],
+    "answer": "21-14",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers hold the record for most NFL Championships with how many?",
+    "options": [
+      "13",
+      "12",
+      "14",
+      "10"
+    ],
+    "answer": "13",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which team is second behind the Packers in total NFL championships?",
+    "options": [
+      "Chicago Bears",
+      "New England Patriots",
+      "Pittsburgh Steelers",
+      "Dallas Cowboys"
+    ],
+    "answer": "Chicago Bears",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' stock is sold to fans but doesn't pay dividends and can't appreciate in value. True or false?",
+    "options": [
+      "True",
+      "False",
+      "It pays small dividends",
+      "It can be resold"
+    ],
+    "answer": "True",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many stock sales have the Packers held (as of 2025)?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "answer": "6",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The most recent Packers stock sale was in what year?",
+    "options": [
+      "2021",
+      "2022",
+      "2019",
+      "2023"
+    ],
+    "answer": "2021",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Approximately how many shareholders do the Packers have?",
+    "options": [
+      "Over 500,000",
+      "Over 300,000",
+      "Over 100,000",
+      "Over 1 million"
+    ],
+    "answer": "Over 500,000",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' board of directors includes how many members?",
+    "options": [
+      "45",
+      "30",
+      "50",
+      "25"
+    ],
+    "answer": "45",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who is the current president/CEO of the Packers?",
+    "options": [
+      "Mark Murphy",
+      "Bob Harlan",
+      "Ron Wolf",
+      "Ted Thompson"
+    ],
+    "answer": "Mark Murphy",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Ron Wolf was the Packers' legendary GM from 1991 to what year?",
+    "options": [
+      "2001",
+      "2000",
+      "1999",
+      "2002"
+    ],
+    "answer": "2001",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Ron Wolf's first major move as GM was trading for whom?",
+    "options": [
+      "Brett Favre",
+      "Reggie White",
+      "Desmond Howard",
+      "Sean Jones"
+    ],
+    "answer": "Brett Favre",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Ted Thompson served as Packers GM from 2005 to what year?",
+    "options": [
+      "2017",
+      "2018",
+      "2016",
+      "2019"
+    ],
+    "answer": "2017",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Ted Thompson's greatest draft pick was arguably whom?",
+    "options": [
+      "Aaron Rodgers",
+      "Clay Matthews",
+      "Jordy Nelson",
+      "Ha Ha Clinton-Dix"
+    ],
+    "answer": "Aaron Rodgers",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Brian Gutekunst became Packers GM in what year?",
+    "options": [
+      "2018",
+      "2019",
+      "2017",
+      "2020"
+    ],
+    "answer": "2018",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' bye week between the NFC Championship and Super Bowl I was how long?",
+    "options": [
+      "Two weeks",
+      "One week",
+      "Three weeks",
+      "No bye"
+    ],
+    "answer": "Two weeks",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' season ticket waitlist has approximately how many names?",
+    "options": [
+      "Over 130,000",
+      "Over 100,000",
+      "Over 50,000",
+      "Over 200,000"
+    ],
+    "answer": "Over 130,000",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The average wait time for Packers season tickets is approximately how long?",
+    "options": [
+      "Over 30 years",
+      "Over 20 years",
+      "Over 10 years",
+      "Over 50 years"
+    ],
+    "answer": "Over 30 years",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Lambeau Field hosted its first game in what year?",
+    "options": [
+      "1957",
+      "1956",
+      "1958",
+      "1955"
+    ],
+    "answer": "1957",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Lambeau Field Atrium houses what?",
+    "options": [
+      "A Packers Hall of Fame and pro shop",
+      "Only a pro shop",
+      "Only offices",
+      "A restaurant only"
+    ],
+    "answer": "A Packers Hall of Fame and pro shop",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the name of the Packers' Hall of Fame?",
+    "options": [
+      "Green Bay Packers Hall of Fame",
+      "Titletown Hall of Fame",
+      "Lombardi Hall of Fame",
+      "Lambeau Hall of Fame"
+    ],
+    "answer": "Green Bay Packers Hall of Fame",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Titletown District adjacent to Lambeau Field includes what amenities?",
+    "options": [
+      "A hotel, restaurants, and public park",
+      "Only parking lots",
+      "A casino",
+      "An airport"
+    ],
+    "answer": "A hotel, restaurants, and public park",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Lambeau Field's south end zone stands are nicknamed what?",
+    "options": [
+      "They don't have a specific nickname",
+      "The Tundra Zone",
+      "The Cheese Section",
+      "The Frozen Zone"
+    ],
+    "answer": "They don't have a specific nickname",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers play their preseason games at Lambeau Field exclusively now. When did they stop playing some home games in Milwaukee?",
+    "options": [
+      "1994",
+      "1993",
+      "1995",
+      "1992"
+    ],
+    "answer": "1994",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Milwaukee County Stadium was used by the Packers for select home games starting in what year?",
+    "options": [
+      "1953",
+      "1950",
+      "1955",
+      "1960"
+    ],
+    "answer": "1953",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers retired number 3 for which player?",
+    "options": [
+      "Tony Canadeo",
+      "Arnie Herber",
+      "Johnny Blood",
+      "Clarke Hinkle"
+    ],
+    "answer": "Tony Canadeo",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers retired number 14 for which player?",
+    "options": [
+      "Don Hutson",
+      "Bart Starr",
+      "Brett Favre",
+      "Paul Hornung"
+    ],
+    "answer": "Don Hutson",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers retired number 15 for which player?",
+    "options": [
+      "Bart Starr",
+      "Don Hutson",
+      "Paul Hornung",
+      "Ray Nitschke"
+    ],
+    "answer": "Bart Starr",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Packers retired number 66 for which player?",
+    "options": [
+      "Ray Nitschke",
+      "Jerry Kramer",
+      "Forrest Gregg",
+      "Fred Miller"
+    ],
+    "answer": "Ray Nitschke",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers retired number 92 for which player?",
+    "options": [
+      "Reggie White",
+      "Gilbert Brown",
+      "Santana Dotson",
+      "Mike Flanagan"
+    ],
+    "answer": "Reggie White",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Has Brett Favre's number 4 been retired by the Packers?",
+    "options": [
+      "Yes",
+      "No",
+      "It's been retired league-wide",
+      "It's still in use"
+    ],
+    "answer": "Yes",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Packers' first three NFL Championships were in which years?",
+    "options": [
+      "1929, 1930, 1931",
+      "1927, 1928, 1929",
+      "1931, 1932, 1933",
+      "1930, 1931, 1932"
+    ],
+    "answer": "1929, 1930, 1931",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who led the Packers to their first three championships?",
+    "options": [
+      "Curly Lambeau",
+      "Vince Lombardi",
+      "Earl Lambeau",
+      "George Calhoun"
+    ],
+    "answer": "Curly Lambeau",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers' name comes from what?",
+    "options": [
+      "The Indian Packing Company where Lambeau worked",
+      "Green Bay's meat packing industry",
+      "A fan vote",
+      "A newspaper contest"
+    ],
+    "answer": "The Indian Packing Company where Lambeau worked",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Indian Packing Company sponsored the team by providing what?",
+    "options": [
+      "Uniforms and a practice field",
+      "Money only",
+      "A stadium",
+      "All equipment"
+    ],
+    "answer": "Uniforms and a practice field",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers joined the NFL (then APFA) in what year?",
+    "options": [
+      "1921",
+      "1919",
+      "1920",
+      "1922"
+    ],
+    "answer": "1921",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers were briefly kicked out of the APFA in 1921 for what?",
+    "options": [
+      "Using college players",
+      "Not paying dues",
+      "Missing games",
+      "Fighting"
+    ],
+    "answer": "Using college players",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who reinstated the Packers to the NFL after they were kicked out?",
+    "options": [
+      "Curly Lambeau (bought the franchise back)",
+      "The NFL commissioner",
+      "Local businessmen",
+      "George Calhoun"
+    ],
+    "answer": "Curly Lambeau (bought the franchise back)",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers are the third-oldest NFL franchise. True or false?",
+    "options": [
+      "True",
+      "False - they're the oldest",
+      "False - they're the second oldest",
+      "False - they're the fourth oldest"
+    ],
+    "answer": "True",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Aaron Rodgers' famous 'discount double check' was a commercial for which company?",
+    "options": [
+      "State Farm",
+      "Geico",
+      "Allstate",
+      "Progressive"
+    ],
+    "answer": "State Farm",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Packers player wore #80 and was a dominant WR from 1999-2012?",
+    "options": [
+      "Donald Driver",
+      "Robert Ferguson",
+      "Javon Walker",
+      "Koren Robinson"
+    ],
+    "answer": "Donald Driver",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Davante Adams wore which number with the Packers?",
+    "options": [
+      "17",
+      "13",
+      "11",
+      "15"
+    ],
+    "answer": "17",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Jordy Nelson wore which number?",
+    "options": [
+      "87",
+      "80",
+      "85",
+      "81"
+    ],
+    "answer": "87",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Clay Matthews III wore which number?",
+    "options": [
+      "52",
+      "55",
+      "50",
+      "54"
+    ],
+    "answer": "52",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What college did Clay Matthews III attend?",
+    "options": [
+      "USC",
+      "UCLA",
+      "Stanford",
+      "Notre Dame"
+    ],
+    "answer": "USC",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers' 1996 team that won Super Bowl XXXI went what regular season record?",
+    "options": [
+      "13-3",
+      "14-2",
+      "12-4",
+      "11-5"
+    ],
+    "answer": "13-3",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers' 2011 season started with a 15-1 record but they lost in the playoffs to whom?",
+    "options": [
+      "New York Giants",
+      "San Francisco 49ers",
+      "New Orleans Saints",
+      "Detroit Lions"
+    ],
+    "answer": "New York Giants",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "That 2011 Packers team set an NFL record for most what in a season?",
+    "options": [
+      "Points scored was not the record",
+      "Passing yards",
+      "Turnovers forced",
+      "They didn't set a notable record"
+    ],
+    "answer": "They didn't set a notable record",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Aaron Rodgers threw how many TDs in the 2011 season?",
+    "options": [
+      "45",
+      "48",
+      "40",
+      "50"
+    ],
+    "answer": "45",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Aaron Rodgers threw how many INTs in the 2011 season?",
+    "options": [
+      "6",
+      "4",
+      "8",
+      "3"
+    ],
+    "answer": "6",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' 2019 team went 13-3 under Matt LaFleur. How many years had it been since their last 13-win season?",
+    "options": [
+      "8 (2011)",
+      "6 (2013)",
+      "4 (2015)",
+      "3 (2016)"
+    ],
+    "answer": "8 (2011)",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In 2020, the Packers went 13-3 again. Aaron Rodgers won MVP with how many TD passes?",
+    "options": [
+      "48",
+      "45",
+      "40",
+      "51"
+    ],
+    "answer": "48",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Aaron Rodgers threw only how many INTs in the 2020 MVP season?",
+    "options": [
+      "5",
+      "3",
+      "7",
+      "8"
+    ],
+    "answer": "5",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Darren Sharper played safety for the Packers from 1997 to what year?",
+    "options": [
+      "2004",
+      "2003",
+      "2005",
+      "2002"
+    ],
+    "answer": "2004",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Al Harris was known for which famous play?",
+    "options": [
+      "An OT interception return for TD vs Seattle in 2003 playoffs",
+      "A game-winning sack",
+      "A fumble return",
+      "A blocked punt"
+    ],
+    "answer": "An OT interception return for TD vs Seattle in 2003 playoffs",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Tramon Williams had a key interception in the 2010 NFC Championship. Against which QB?",
+    "options": [
+      "Jay Cutler",
+      "Rex Grossman",
+      "Josh McCown",
+      "Kyle Orton"
+    ],
+    "answer": "Jay Cutler",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Sam Shields played CB for the Packers from 2010 to what year?",
+    "options": [
+      "2016",
+      "2017",
+      "2015",
+      "2018"
+    ],
+    "answer": "2016",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "B.J. Raji caught a pick-six in the 2010 NFC Championship. What position did he play?",
+    "options": [
+      "Nose tackle",
+      "Defensive end",
+      "Linebacker",
+      "Safety"
+    ],
+    "answer": "Nose tackle",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The 'Fail Mary' was a controversial call in a 2012 game involving replacement refs. Which team were the Packers playing?",
+    "options": [
+      "Seattle Seahawks",
+      "Chicago Bears",
+      "Minnesota Vikings",
+      "San Francisco 49ers"
+    ],
+    "answer": "Seattle Seahawks",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Seahawk caught the controversial 'Fail Mary' pass?",
+    "options": [
+      "Golden Tate",
+      "Russell Wilson",
+      "Marshawn Lynch",
+      "Doug Baldwin"
+    ],
+    "answer": "Golden Tate",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Packers DB appeared to have intercepted the 'Fail Mary' pass?",
+    "options": [
+      "M.D. Jennings",
+      "Sam Shields",
+      "Morgan Burnett",
+      "Charles Woodson"
+    ],
+    "answer": "M.D. Jennings",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' 2023 season saw Jordan Love become the full-time starter. What was their record?",
+    "options": [
+      "9-8",
+      "8-9",
+      "10-7",
+      "7-10"
+    ],
+    "answer": "9-8",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jordan Love attended which college?",
+    "options": [
+      "Utah State",
+      "Utah",
+      "BYU",
+      "Boise State"
+    ],
+    "answer": "Utah State",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers selected Jordan Love with which overall pick in 2020?",
+    "options": [
+      "26th",
+      "24th",
+      "30th",
+      "22nd"
+    ],
+    "answer": "26th",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The selection of Jordan Love in 2020 reportedly surprised which current Packers QB?",
+    "options": [
+      "Aaron Rodgers",
+      "Tim Boyle",
+      "Matt Flynn",
+      "No one was surprised"
+    ],
+    "answer": "Aaron Rodgers",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Packers' training camp is held at what facility?",
+    "options": [
+      "Ray Nitschke Field (adjacent to Lambeau)",
+      "Don Hutson Center",
+      "Both",
+      "A separate facility in Ashwaubenon"
+    ],
+    "answer": "Ray Nitschke Field (adjacent to Lambeau)",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Don Hutson Center is what type of facility?",
+    "options": [
+      "An indoor practice facility",
+      "A museum",
+      "A hotel",
+      "A restaurant"
+    ],
+    "answer": "An indoor practice facility",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Lambeau Field's largest renovation expanded seating to what capacity?",
+    "options": [
+      "Over 80,000",
+      "Over 75,000",
+      "Over 70,000",
+      "Over 85,000"
+    ],
+    "answer": "Over 80,000",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What year was the south end zone of Lambeau Field enclosed?",
+    "options": [
+      "2013",
+      "2012",
+      "2014",
+      "2011"
+    ],
+    "answer": "2013",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers have a perfect record at Lambeau in playoff games since 2000. True or false?",
+    "options": [
+      "False",
+      "True",
+      "Almost perfect (1 loss)",
+      "They rarely play at home"
+    ],
+    "answer": "False",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Matt Flynn set a Packers single-game passing record with 480 yards in 2011 against which team?",
+    "options": [
+      "Detroit Lions",
+      "Chicago Bears",
+      "Minnesota Vikings",
+      "Tampa Bay Buccaneers"
+    ],
+    "answer": "Detroit Lions",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Matt Flynn threw how many TDs in that record-setting 2011 game?",
+    "options": [
+      "6",
+      "5",
+      "7",
+      "4"
+    ],
+    "answer": "6",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers RB holds the franchise record for rushing TDs in a season?",
+    "options": [
+      "Ahman Green",
+      "Jim Taylor",
+      "Aaron Jones",
+      "Eddie Lacy"
+    ],
+    "answer": "Jim Taylor",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jim Taylor rushed for how many TDs in 1962?",
+    "options": [
+      "19",
+      "17",
+      "15",
+      "20"
+    ],
+    "answer": "19",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Eddie Lacy won Offensive Rookie of the Year in what year?",
+    "options": [
+      "2013",
+      "2014",
+      "2012",
+      "2015"
+    ],
+    "answer": "2013",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Eddie Lacy rushed for how many yards as a rookie?",
+    "options": [
+      "1,178",
+      "1,100",
+      "1,250",
+      "1,050"
+    ],
+    "answer": "1,178",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers WR caught Aaron Rodgers' 'Hail Mary' TD against the Lions in 2015?",
+    "options": [
+      "Richard Rodgers",
+      "Randall Cobb",
+      "Davante Adams",
+      "James Jones"
+    ],
+    "answer": "Richard Rodgers",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers' 'Dagger' play in the 2010 NFC Championship was a TD pass to whom?",
+    "options": [
+      "Greg Jennings",
+      "Jordy Nelson",
+      "James Jones",
+      "Donald Driver"
+    ],
+    "answer": "Greg Jennings",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers won their first game at the new City Stadium (later Lambeau) against whom?",
+    "options": [
+      "Chicago Bears",
+      "Detroit Lions",
+      "New York Giants",
+      "Cleveland Browns"
+    ],
+    "answer": "Chicago Bears",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Curly Lambeau left the Packers to coach which team?",
+    "options": [
+      "Chicago Cardinals",
+      "Washington Redskins",
+      "Both",
+      "He retired from coaching"
+    ],
+    "answer": "Both",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Mike Holmgren won how many Super Bowls as Packers coach?",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "answer": "1",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Mike McCarthy was fired during the 2018 season after a loss to whom?",
+    "options": [
+      "Arizona Cardinals",
+      "Chicago Bears",
+      "Detroit Lions",
+      "Minnesota Vikings"
+    ],
+    "answer": "Arizona Cardinals",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Joe Philbin served as interim head coach for how many games after McCarthy was fired?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "answer": "4",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Mike McCarthy later became head coach of which team?",
+    "options": [
+      "Dallas Cowboys",
+      "New York Giants",
+      "Cleveland Browns",
+      "Jacksonville Jaguars"
+    ],
+    "answer": "Dallas Cowboys",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Matt LaFleur's brother Mike coaches for which NFL team?",
+    "options": [
+      "Los Angeles Rams (as OC)",
+      "He's also coached various teams",
+      "Green Bay Packers",
+      "Minnesota Vikings"
+    ],
+    "answer": "He's also coached various teams",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' 1962 championship team is often considered one of the greatest ever. What was their record?",
+    "options": [
+      "13-1",
+      "14-0",
+      "12-2",
+      "11-3"
+    ],
+    "answer": "13-1",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Johnny Blood (McNally) was one of the Packers' early stars. What position did he play?",
+    "options": [
+      "Halfback",
+      "Quarterback",
+      "End",
+      "Tackle"
+    ],
+    "answer": "Halfback",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Clarke Hinkle was a Packers fullback whose number was retired. What number?",
+    "options": [
+      "30",
+      "35",
+      "33",
+      "31"
+    ],
+    "answer": "30",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' rivalry with the Bears has been played how many times (approximately)?",
+    "options": [
+      "Over 200",
+      "Over 150",
+      "Over 180",
+      "Over 250"
+    ],
+    "answer": "Over 200",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which team leads the all-time series between the Packers and Bears?",
+    "options": [
+      "Packers",
+      "Bears",
+      "It's tied",
+      "They don't track it"
+    ],
+    "answer": "Packers",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers' home winning streak at Lambeau Field in the 1990s-2000s was how many games?",
+    "options": [
+      "It varied - no notable long streak",
+      "25",
+      "30",
+      "35"
+    ],
+    "answer": "It varied - no notable long streak",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Aaron Rodgers' famous 'run the table' call in 2016 sparked how many consecutive wins?",
+    "options": [
+      "6",
+      "8",
+      "5",
+      "7"
+    ],
+    "answer": "6",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The 'run the table' streak ended in which game?",
+    "options": [
+      "NFC Championship loss to Atlanta",
+      "Divisional loss to Dallas",
+      "Wild Card loss to NY Giants",
+      "Super Bowl loss to Pittsburgh"
+    ],
+    "answer": "NFC Championship loss to Atlanta",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Aaron Rodgers played with a broken collarbone in 2017 and returned for which game?",
+    "options": [
+      "Week 15 vs Carolina",
+      "He didn't return that season",
+      "Week 16 vs Minnesota",
+      "Week 17 vs Detroit"
+    ],
+    "answer": "Week 15 vs Carolina",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers drafted Aaron Rodgers despite already having which veteran QB?",
+    "options": [
+      "Brett Favre",
+      "Doug Pederson",
+      "Mark Brunell",
+      "Kurt Warner"
+    ],
+    "answer": "Brett Favre",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Reggie White signed with the Packers as a free agent in what year?",
+    "options": [
+      "1993",
+      "1992",
+      "1994",
+      "1995"
+    ],
+    "answer": "1993",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Reggie White's signing was significant because it was one of the first major free agent signings after what?",
+    "options": [
+      "Free agency was established",
+      "The 1987 strike",
+      "The merger",
+      "The salary cap era began"
+    ],
+    "answer": "Free agency was established",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers TE caught the game-tying Hail Mary from Rodgers in the 2015 divisional round vs Arizona?",
+    "options": [
+      "Jeff Janis caught it to tie, not a TE",
+      "Richard Rodgers",
+      "Andrew Quarless",
+      "Jermichael Finley"
+    ],
+    "answer": "Jeff Janis caught it to tie, not a TE",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jermichael Finley played TE for the Packers from 2008 to what year?",
+    "options": [
+      "2013",
+      "2012",
+      "2014",
+      "2011"
+    ],
+    "answer": "2013",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jermichael Finley's career ended due to what injury?",
+    "options": [
+      "Spinal cord contusion",
+      "Torn ACL",
+      "Broken neck",
+      "Concussion"
+    ],
+    "answer": "Spinal cord contusion",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Robert Tonyan led all TEs in TD receptions in 2020 with how many?",
+    "options": [
+      "11",
+      "9",
+      "13",
+      "8"
+    ],
+    "answer": "11",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers LB was a 5th-round pick in 2009 and became a star pass rusher?",
+    "options": [
+      "Clay Matthews III",
+      "Erik Walden",
+      "Brad Jones",
+      "A.J. Hawk"
+    ],
+    "answer": "Clay Matthews III",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "A.J. Hawk played LB for the Packers from 2006 to what year?",
+    "options": [
+      "2014",
+      "2013",
+      "2015",
+      "2012"
+    ],
+    "answer": "2014",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "A.J. Hawk was drafted with what overall pick in 2006?",
+    "options": [
+      "5th",
+      "3rd",
+      "8th",
+      "10th"
+    ],
+    "answer": "5th",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Nick Perry had how many sacks in the Packers' 2016 playoff run?",
+    "options": [
+      "He had a strong season but limited playoff sacks",
+      "3",
+      "5",
+      "1"
+    ],
+    "answer": "He had a strong season but limited playoff sacks",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' 2019 draft included which safety from Maryland?",
+    "options": [
+      "Darnell Savage",
+      "Ha Ha Clinton-Dix",
+      "Morgan Burnett",
+      "Nick Collins"
+    ],
+    "answer": "Darnell Savage",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Ha Ha Clinton-Dix played safety for the Packers from 2014 to what year?",
+    "options": [
+      "2018",
+      "2017",
+      "2019",
+      "2016"
+    ],
+    "answer": "2018",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Quay Walker plays what position for the Packers?",
+    "options": [
+      "Inside linebacker",
+      "Outside linebacker",
+      "Safety",
+      "Defensive end"
+    ],
+    "answer": "Inside linebacker",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Quay Walker was a first-round pick from which college?",
+    "options": [
+      "Georgia",
+      "Alabama",
+      "Michigan",
+      "Clemson"
+    ],
+    "answer": "Georgia",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers selected Lukas Van Ness in the 2023 first round from which school?",
+    "options": [
+      "Iowa",
+      "Michigan",
+      "Ohio State",
+      "Penn State"
+    ],
+    "answer": "Iowa",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jordan Love's breakout 2024 season saw him throw approximately how many TDs?",
+    "options": [
+      "32",
+      "25",
+      "28",
+      "35"
+    ],
+    "answer": "32",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers RB had over 1,000 rushing yards in 2023?",
+    "options": [
+      "Aaron Jones",
+      "AJ Dillon",
+      "Neither reached 1,000",
+      "Josh Jacobs"
+    ],
+    "answer": "Aaron Jones",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Josh Jacobs signed with the Packers in 2024 from which team?",
+    "options": [
+      "Las Vegas Raiders",
+      "Green Bay had Jones not Jacobs in 2024",
+      "He was always a Packer",
+      "Denver Broncos"
+    ],
+    "answer": "Las Vegas Raiders",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers' logo (the 'G') was designed in what year?",
+    "options": [
+      "1961",
+      "1959",
+      "1963",
+      "1965"
+    ],
+    "answer": "1961",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who designed the Packers' 'G' logo?",
+    "options": [
+      "Equipment manager George Braisher",
+      "Vince Lombardi",
+      "A local artist",
+      "The NFL design team"
+    ],
+    "answer": "Equipment manager George Braisher",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' G logo has been used by many high schools. The Packers allow this. True or false?",
+    "options": [
+      "False - they selectively enforce it",
+      "True - they don't enforce it for schools",
+      "They charge a fee",
+      "Only in Wisconsin"
+    ],
+    "answer": "False - they selectively enforce it",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Aaron Rodgers hosted which TV show in 2021?",
+    "options": [
+      "Jeopardy! (as guest host)",
+      "SNL",
+      "The Tonight Show",
+      "Celebrity Wheel of Fortune"
+    ],
+    "answer": "Jeopardy! (as guest host)",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Packers' practice squad and roster limit follows the same NFL rules as all teams. What is the current 53-man roster limit?",
+    "options": [
+      "53",
+      "55",
+      "50",
+      "48"
+    ],
+    "answer": "53",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Titletown development across from Lambeau Field opened in what year?",
+    "options": [
+      "2017",
+      "2018",
+      "2016",
+      "2019"
+    ],
+    "answer": "2017",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Lodge Kohler is a hotel in Titletown. It has how many rooms?",
+    "options": [
+      "Approximately 144",
+      "200",
+      "100",
+      "250"
+    ],
+    "answer": "Approximately 144",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Bart Starr passed away in what year?",
+    "options": [
+      "2019",
+      "2020",
+      "2018",
+      "2021"
+    ],
+    "answer": "2019",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What number did Bart Starr wear?",
+    "options": [
+      "15",
+      "12",
+      "14",
+      "10"
+    ],
+    "answer": "15",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Reggie White passed away in what year?",
+    "options": [
+      "2004",
+      "2005",
+      "2003",
+      "2006"
+    ],
+    "answer": "2004",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Lombardi Trophy is made of what material?",
+    "options": [
+      "Sterling silver",
+      "Gold",
+      "Bronze",
+      "Platinum"
+    ],
+    "answer": "Sterling silver",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How much does the Lombardi Trophy weigh?",
+    "options": [
+      "About 7 pounds",
+      "About 10 pounds",
+      "About 15 pounds",
+      "About 5 pounds"
+    ],
+    "answer": "About 7 pounds",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Lombardi Trophy is made by which company?",
+    "options": [
+      "Tiffany & Co.",
+      "Rolex",
+      "Cartier",
+      "Jostens"
+    ],
+    "answer": "Tiffany & Co.",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Packers WR was known for catching passes with one hand and later became an analyst?",
+    "options": [
+      "Greg Jennings",
+      "Donald Driver",
+      "Jordy Nelson",
+      "James Jones"
+    ],
+    "answer": "Greg Jennings",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Bart Starr's career passer rating was what?",
+    "options": [
+      "80.5",
+      "75.0",
+      "85.0",
+      "90.0"
+    ],
+    "answer": "80.5",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many career TD passes did Bart Starr throw?",
+    "options": [
+      "152",
+      "180",
+      "125",
+      "200"
+    ],
+    "answer": "152",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers drafted Javon Walker in what year?",
+    "options": [
+      "2002",
+      "2003",
+      "2001",
+      "2004"
+    ],
+    "answer": "2002",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers DE had 14.5 sacks in 2010?",
+    "options": [
+      "Clay Matthews",
+      "Cullen Jenkins",
+      "Ryan Pickett",
+      "B.J. Raji"
+    ],
+    "answer": "Clay Matthews",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers selected Damarious Randall in the 1st round of which draft?",
+    "options": [
+      "2015",
+      "2014",
+      "2016",
+      "2013"
+    ],
+    "answer": "2015",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Micah Hyde played for the Packers from 2013 to what year?",
+    "options": [
+      "2016",
+      "2017",
+      "2015",
+      "2018"
+    ],
+    "answer": "2016",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Morgan Burnett played safety for the Packers from 2010 to what year?",
+    "options": [
+      "2017",
+      "2018",
+      "2016",
+      "2019"
+    ],
+    "answer": "2017",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers RB was nicknamed 'The Bus' and wore #30?",
+    "options": [
+      "Ahman Green wore 30",
+      "John Brockington",
+      "Gerry Ellis",
+      "Brent Fullwood"
+    ],
+    "answer": "Ahman Green wore 30",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Ahman Green wore which number?",
+    "options": [
+      "30",
+      "34",
+      "28",
+      "25"
+    ],
+    "answer": "30",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "John Brockington was the Packers' top rusher in the early 1970s. He was Rookie of the Year in what year?",
+    "options": [
+      "1971",
+      "1972",
+      "1970",
+      "1973"
+    ],
+    "answer": "1971",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "James Starks played RB for the Packers and had a big 2010 playoff run. From which school did he come?",
+    "options": [
+      "Buffalo",
+      "Alabama",
+      "Georgia",
+      "Clemson"
+    ],
+    "answer": "Buffalo",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Ty Montgomery was converted from WR to RB for the Packers in what year?",
+    "options": [
+      "2016",
+      "2015",
+      "2017",
+      "2018"
+    ],
+    "answer": "2016",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Aaron Jones scored how many TDs in the 2019 season?",
+    "options": [
+      "19",
+      "16",
+      "14",
+      "21"
+    ],
+    "answer": "19",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Aaron Jones scored 4 TDs in a 2019 game against which team?",
+    "options": [
+      "Dallas Cowboys",
+      "Detroit Lions",
+      "Minnesota Vikings",
+      "Oakland Raiders"
+    ],
+    "answer": "Dallas Cowboys",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Marquez Valdes-Scantling played for the Packers from 2018 to what year?",
+    "options": [
+      "2021",
+      "2022",
+      "2020",
+      "2023"
+    ],
+    "answer": "2021",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Allen Lazard became the Packers' #1 WR in 2022 after whose departure?",
+    "options": [
+      "Davante Adams",
+      "Randall Cobb",
+      "Marquez Valdes-Scantling",
+      "Equanimeous St. Brown"
+    ],
+    "answer": "Davante Adams",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Packers drafted Jayden Reed in 2023 from which college?",
+    "options": [
+      "Michigan State",
+      "Michigan",
+      "Ohio State",
+      "Penn State"
+    ],
+    "answer": "Michigan State",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jayden Reed plays what position?",
+    "options": [
+      "Wide receiver",
+      "Running back",
+      "Tight end",
+      "Cornerback"
+    ],
+    "answer": "Wide receiver",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Tucker Kraft plays what position for the Packers?",
+    "options": [
+      "Tight end",
+      "Wide receiver",
+      "Fullback",
+      "Linebacker"
+    ],
+    "answer": "Tight end",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Packers TE wore #88 and was a Pro Bowl selection in 2000s?",
+    "options": [
+      "Bubba Franks",
+      "Mark Chmura",
+      "Keith Jackson",
+      "Jermichael Finley"
+    ],
+    "answer": "Bubba Franks",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Mark Chmura was a key Packers TE during the Super Bowl XXXI era. What number did he wear?",
+    "options": [
+      "89",
+      "88",
+      "85",
+      "87"
+    ],
+    "answer": "89",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Keith Jackson played TE for the Packers and caught a TD in Super Bowl XXXI. True or false?",
+    "options": [
+      "True",
+      "False",
+      "He wasn't on the team",
+      "He played but didn't score"
+    ],
+    "answer": "True",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The 1997 Packers defense was anchored by Reggie White and which other DE?",
+    "options": [
+      "Sean Jones",
+      "Gabe Wilkins",
+      "Keith McKenzie",
+      "Vonnie Holliday"
+    ],
+    "answer": "Gabe Wilkins",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Sean Jones played DE for the Packers from 1994 to what year?",
+    "options": [
+      "1996",
+      "1997",
+      "1995",
+      "1998"
+    ],
+    "answer": "1996",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' secondary in the mid-1990s featured Craig Newsome and which other CB?",
+    "options": [
+      "Doug Evans",
+      "Tyrone Williams",
+      "Mike Prior",
+      "LeRoy Butler"
+    ],
+    "answer": "Doug Evans",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Eugene Robinson played safety for the Packers in 1996-1997. He was arrested before which Super Bowl?",
+    "options": [
+      "Super Bowl XXXIII (with Atlanta, not Green Bay)",
+      "Super Bowl XXXI",
+      "Super Bowl XXXII",
+      "He was never arrested"
+    ],
+    "answer": "Super Bowl XXXIII (with Atlanta, not Green Bay)",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' offensive line in the 1990s featured which center known as 'Frankie Bag of Donuts'?",
+    "options": [
+      "Frank Winters",
+      "Jeff Dellenbach",
+      "Adam Timmerman",
+      "Mike Flanagan"
+    ],
+    "answer": "Frank Winters",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Adam Timmerman played guard for the Packers during which Super Bowl wins?",
+    "options": [
+      "Super Bowl XXXI",
+      "Super Bowl XXXI and XXXII appearance",
+      "Super Bowl XLV",
+      "None"
+    ],
+    "answer": "Super Bowl XXXI and XXXII appearance",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers won the NFC Championship in 2010 at which stadium?",
+    "options": [
+      "Soldier Field (Chicago)",
+      "Lambeau Field",
+      "Qwest Field",
+      "Metrodome"
+    ],
+    "answer": "Soldier Field (Chicago)",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many road games did the 2010 Packers win in the playoffs before the Super Bowl?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "answer": "2",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The 2010 Packers beat which team in the Wild Card round?",
+    "options": [
+      "Philadelphia Eagles",
+      "New York Giants",
+      "New Orleans Saints",
+      "Seattle Seahawks"
+    ],
+    "answer": "Philadelphia Eagles",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Tramon Williams had 2 interceptions in the 2010 Wild Card game vs the Eagles. True or false?",
+    "options": [
+      "True",
+      "False",
+      "He had 1",
+      "He wasn't in that game"
+    ],
+    "answer": "True",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In Super Bowl XLV, the Packers scored first on what play?",
+    "options": [
+      "Nick Collins pick-six",
+      "Aaron Rodgers TD pass",
+      "Mason Crosby field goal",
+      "Jordy Nelson TD catch"
+    ],
+    "answer": "Nick Collins pick-six",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jordy Nelson had how many receiving yards in Super Bowl XLV?",
+    "options": [
+      "140",
+      "120",
+      "100",
+      "160"
+    ],
+    "answer": "140",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The halftime performer at Super Bowl XLV was which artist?",
+    "options": [
+      "The Black Eyed Peas",
+      "Madonna",
+      "Beyonc\u00e9",
+      "Bruce Springsteen"
+    ],
+    "answer": "The Black Eyed Peas",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Super Bowl XLV was played on February 6 of what year?",
+    "options": [
+      "2011",
+      "2010",
+      "2012",
+      "2009"
+    ],
+    "answer": "2011",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Packers' defense in Super Bowl XLV forced how many turnovers?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": "3",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the 2020 NFC Championship, the Packers lost 31-26 to Tampa Bay. Aaron Rodgers was intercepted by whom on a key play?",
+    "options": [
+      "Sean Murphy-Bunting",
+      "Devin White",
+      "Lavonte David",
+      "Carlton Davis"
+    ],
+    "answer": "Sean Murphy-Bunting",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' 2021 season ended with a home playoff loss to which team?",
+    "options": [
+      "San Francisco 49ers",
+      "Tampa Bay Buccaneers",
+      "Los Angeles Rams",
+      "Dallas Cowboys"
+    ],
+    "answer": "San Francisco 49ers",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "That 2021 playoff loss to the 49ers was decided by what?",
+    "options": [
+      "A blocked field goal / special teams disaster",
+      "A last-second Hail Mary",
+      "An overtime interception",
+      "A safety"
+    ],
+    "answer": "A blocked field goal / special teams disaster",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' 2022 season ended with a poor record of what?",
+    "options": [
+      "8-9",
+      "7-10",
+      "9-8",
+      "6-11"
+    ],
+    "answer": "8-9",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Aaron Rodgers' final season in Green Bay (2022) saw him throw how many TDs?",
+    "options": [
+      "26",
+      "30",
+      "22",
+      "35"
+    ],
+    "answer": "26",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers traded Aaron Rodgers to the Jets for how many draft picks?",
+    "options": [
+      "Multiple picks including a 1st",
+      "A 1st only",
+      "A 2nd only",
+      "Two 1sts"
+    ],
+    "answer": "Multiple picks including a 1st",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers player famously did the 'belt' celebration before Aaron Rodgers popularized it?",
+    "options": [
+      "Aaron Rodgers created it",
+      "Greg Jennings",
+      "Donald Driver",
+      "James Jones"
+    ],
+    "answer": "Aaron Rodgers created it",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Aaron Rodgers' signature celebration is what?",
+    "options": [
+      "The Championship Belt",
+      "The Discount Double Check",
+      "The Belt",
+      "All of the above"
+    ],
+    "answer": "The Championship Belt",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Packers selected Eric Stokes in the 1st round of 2021 from which college?",
+    "options": [
+      "Georgia",
+      "Alabama",
+      "LSU",
+      "Clemson"
+    ],
+    "answer": "Georgia",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Devonte Wyatt was a 1st round pick from which school?",
+    "options": [
+      "Georgia",
+      "Alabama",
+      "Ohio State",
+      "Michigan"
+    ],
+    "answer": "Georgia",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers have drafted multiple Georgia Bulldogs in recent years. True or false?",
+    "options": [
+      "True",
+      "False",
+      "Only one",
+      "Three or more"
+    ],
+    "answer": "True",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Elgton Jenkins plays what position for the Packers?",
+    "options": [
+      "Offensive line (guard/tackle)",
+      "Center only",
+      "Defensive tackle",
+      "Tight end"
+    ],
+    "answer": "Offensive line (guard/tackle)",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "David Bakhtiari plays what position?",
+    "options": [
+      "Left tackle",
+      "Right tackle",
+      "Left guard",
+      "Center"
+    ],
+    "answer": "Left tackle",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "David Bakhtiari was drafted in what round?",
+    "options": [
+      "4th",
+      "3rd",
+      "2nd",
+      "5th"
+    ],
+    "answer": "4th",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' offensive line coach for many years was James Campen. True or false?",
+    "options": [
+      "True",
+      "False",
+      "It was Adam Stenavich",
+      "It was Tom Clements"
+    ],
+    "answer": "True",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Adam Stenavich became the Packers' offensive coordinator in what year?",
+    "options": [
+      "2022",
+      "2021",
+      "2023",
+      "2020"
+    ],
+    "answer": "2022",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Joe Barry served as Packers defensive coordinator under LaFleur from 2021 to what year?",
+    "options": [
+      "2023",
+      "2022",
+      "2024",
+      "He's still DC"
+    ],
+    "answer": "2023",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jeff Hafley became the Packers' defensive coordinator in what year?",
+    "options": [
+      "2024",
+      "2023",
+      "2025",
+      "2022"
+    ],
+    "answer": "2024",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Matt LaFleur's record in his first three seasons was approximately what combined?",
+    "options": [
+      "39-10",
+      "36-13",
+      "42-8",
+      "33-15"
+    ],
+    "answer": "39-10",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which coach led the Packers to their only Super Bowl appearance between 1968 and 1996?",
+    "options": [
+      "None - they didn't appear in any",
+      "Mike Holmgren",
+      "Bart Starr",
+      "Forrest Gregg"
+    ],
+    "answer": "None - they didn't appear in any",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Forrest Gregg coached the Packers from 1984 to what year?",
+    "options": [
+      "1987",
+      "1988",
+      "1986",
+      "1989"
+    ],
+    "answer": "1987",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' 1993 Wild Card win was their first playoff victory since what year?",
+    "options": [
+      "1982",
+      "1983",
+      "1972",
+      "1967"
+    ],
+    "answer": "1982",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' salary cap is managed the same as all NFL teams. True or false?",
+    "options": [
+      "True",
+      "False - they get special treatment",
+      "False - they have a lower cap",
+      "False - they have a higher cap"
+    ],
+    "answer": "True",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Green Bay is in which county in Wisconsin?",
+    "options": [
+      "Brown County",
+      "Green Bay County",
+      "Packers County",
+      "Lambeau County"
+    ],
+    "answer": "Brown County",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' practice facility Ray Nitschke Field can hold how many spectators for training camp?",
+    "options": [
+      "Several thousand on natural hill seating",
+      "10,000",
+      "25,000",
+      "No spectators allowed"
+    ],
+    "answer": "Several thousand on natural hill seating",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Brett Favre threw his first NFL pass as a Packer. It was intercepted. True or false?",
+    "options": [
+      "False - his first completion was to himself (batted ball)",
+      "True",
+      "His first pass was a TD",
+      "His first pass was incomplete"
+    ],
+    "answer": "False - his first completion was to himself (batted ball)",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Brett Favre's first NFL touchdown pass was a 35-yarder to whom in 1992?",
+    "options": [
+      "Kitrick Taylor",
+      "Sterling Sharpe",
+      "Robert Brooks",
+      "Ed West"
+    ],
+    "answer": "Kitrick Taylor",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "That first Favre TD came against which team to win the game?",
+    "options": [
+      "Cincinnati Bengals",
+      "Tampa Bay Buccaneers",
+      "Detroit Lions",
+      "Minnesota Vikings"
+    ],
+    "answer": "Cincinnati Bengals",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' uniforms have remained largely unchanged since which decade?",
+    "options": [
+      "1960s",
+      "1950s",
+      "1970s",
+      "1980s"
+    ],
+    "answer": "1960s",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers' throwback uniforms feature what color scheme?",
+    "options": [
+      "Blue and gold (ACME Packers)",
+      "Red and white",
+      "Brown and gold",
+      "Black and green"
+    ],
+    "answer": "Blue and gold (ACME Packers)",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The ACME Packers throwback refers to which era?",
+    "options": [
+      "1920s-1930s",
+      "1940s-1950s",
+      "1950s-1960s",
+      "1910s-1920s"
+    ],
+    "answer": "1920s-1930s",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers have had how many head coaches in franchise history (through 2025)?",
+    "options": [
+      "16",
+      "14",
+      "18",
+      "20"
+    ],
+    "answer": "16",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers coach had the shortest tenure?",
+    "options": [
+      "Ray Rhodes (1 season)",
+      "Phil Bengtson",
+      "Gene Ronzani",
+      "Lisle Blackbourn"
+    ],
+    "answer": "Ray Rhodes (1 season)",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Gene Ronzani coached the Packers from 1950 to what year?",
+    "options": [
+      "1953",
+      "1952",
+      "1954",
+      "1951"
+    ],
+    "answer": "1953",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Lisle Blackbourn coached the Packers from 1954 to what year?",
+    "options": [
+      "1957",
+      "1956",
+      "1958",
+      "1955"
+    ],
+    "answer": "1957",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Ray 'Scooter' McLean coached the Packers for one season (1958) with what record?",
+    "options": [
+      "1-10-1",
+      "2-9-1",
+      "0-12",
+      "3-9"
+    ],
+    "answer": "1-10-1",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Vince Lombardi replaced McLean and immediately improved the Packers to what record in 1959?",
+    "options": [
+      "7-5",
+      "8-4",
+      "6-6",
+      "9-3"
+    ],
+    "answer": "7-5",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Lombardi era Packers won how many consecutive NFL titles?",
+    "options": [
+      "3 (1965-1967)",
+      "2",
+      "4",
+      "5"
+    ],
+    "answer": "3 (1965-1967)",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers' dynasty under Lombardi is considered one of the greatest in NFL history. They won 5 titles in how many years?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "6"
+    ],
+    "answer": "7",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jerry Kramer's 'Instant Replay' book chronicled which Packers season?",
+    "options": [
+      "1967",
+      "1966",
+      "1968",
+      "1965"
+    ],
+    "answer": "1967",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Jerry Kramer was inducted into the Pro Football Hall of Fame in what year?",
+    "options": [
+      "2018",
+      "2017",
+      "2019",
+      "2016"
+    ],
+    "answer": "2018",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Fuzzy Thurston played which position for the Lombardi-era Packers?",
+    "options": [
+      "Left guard",
+      "Right guard",
+      "Center",
+      "Tackle"
+    ],
+    "answer": "Left guard",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Bob Skoronski played which position?",
+    "options": [
+      "Left tackle",
+      "Right tackle",
+      "Guard",
+      "Center"
+    ],
+    "answer": "Left tackle",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The 'Packer Sweep' was the signature play of the Lombardi era. What type of play was it?",
+    "options": [
+      "An outside run with pulling guards",
+      "A pass play",
+      "A draw play",
+      "An option play"
+    ],
+    "answer": "An outside run with pulling guards",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Max McGee caught 7 passes for 138 yards in Super Bowl I despite being a backup who partied the night before. True or false?",
+    "options": [
+      "True",
+      "False",
+      "He was the starter",
+      "He caught 4 passes"
+    ],
+    "answer": "True",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Boyd Dowler was injured early in Super Bowl I, leading to Max McGee's heroic performance. What position did Dowler play?",
+    "options": [
+      "Wide receiver/end",
+      "Quarterback",
+      "Running back",
+      "Tight end"
+    ],
+    "answer": "Wide receiver/end",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Herb Adderley had a key interception return for a TD in which Super Bowl?",
+    "options": [
+      "Super Bowl II",
+      "Super Bowl I",
+      "Both",
+      "Neither"
+    ],
+    "answer": "Super Bowl II",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' 1996 playoff run to Super Bowl XXXI included beating which teams?",
+    "options": [
+      "49ers, Panthers, Patriots",
+      "Cowboys, Panthers, Patriots",
+      "49ers, Cowboys, Patriots",
+      "Panthers, Cowboys, Patriots"
+    ],
+    "answer": "49ers, Panthers, Patriots",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the 1996 NFC Championship, the Packers beat the Panthers by what score?",
+    "options": [
+      "30-13",
+      "27-17",
+      "35-14",
+      "24-10"
+    ],
+    "answer": "30-13",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Brett Favre threw an 81-yard TD to Andre Rison on the first play of Super Bowl XXXI. True or false?",
+    "options": [
+      "False - it was the second play",
+      "True",
+      "It was a 54-yard TD",
+      "Rison wasn't in the game"
+    ],
+    "answer": "False - it was the second play",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Andre Rison signed with the Packers in 1996 after being released by which team?",
+    "options": [
+      "Jacksonville Jaguars",
+      "Cleveland Browns",
+      "Atlanta Falcons",
+      "Kansas City Chiefs"
+    ],
+    "answer": "Jacksonville Jaguars",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' current fight song is 'Go! You Packers Go!' True or false?",
+    "options": [
+      "True",
+      "False - it's called 'Bang the Drum'",
+      "False - they don't have one",
+      "True but it's not played often"
+    ],
+    "answer": "True",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Packers play in the smallest market in major American professional sports. Approximately how many people live in the Green Bay metro area?",
+    "options": [
+      "320,000",
+      "500,000",
+      "200,000",
+      "100,000"
+    ],
+    "answer": "320,000",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' Lambeau Field was expanded most recently in what year?",
+    "options": [
+      "2013",
+      "2015",
+      "2003",
+      "2018"
+    ],
+    "answer": "2013",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the highest recorded attendance at Lambeau Field?",
+    "options": [
+      "About 81,441",
+      "About 78,000",
+      "About 83,000",
+      "About 75,000"
+    ],
+    "answer": "About 81,441",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Lambeau Field has hosted how many NFL Playoff games (approximately)?",
+    "options": [
+      "Over 30",
+      "Over 20",
+      "Over 40",
+      "Over 15"
+    ],
+    "answer": "Over 30",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers selected Darnell Savage in the 2019 draft with which pick?",
+    "options": [
+      "21st",
+      "26th",
+      "30th",
+      "18th"
+    ],
+    "answer": "21st",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers LB was a 2019 All-Pro from the Smith brothers duo?",
+    "options": [
+      "Za'Darius Smith",
+      "Preston Smith",
+      "Both",
+      "Neither"
+    ],
+    "answer": "Za'Darius Smith",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Preston Smith plays what position?",
+    "options": [
+      "Outside linebacker",
+      "Defensive end",
+      "Inside linebacker",
+      "Safety"
+    ],
+    "answer": "Outside linebacker",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The Packers released Aaron Rodgers' top target Davante Adams and drafted which WRs in 2022?",
+    "options": [
+      "Christian Watson and Romeo Doubs",
+      "Only Christian Watson",
+      "Only Romeo Doubs",
+      "Neither - they were free agents"
+    ],
+    "answer": "Christian Watson and Romeo Doubs",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Christian Watson had a breakout game with 3 TDs against which team in 2022?",
+    "options": [
+      "Dallas Cowboys",
+      "Minnesota Vikings",
+      "Chicago Bears",
+      "Detroit Lions"
+    ],
+    "answer": "Dallas Cowboys",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers' 2023 playoff run included an upset win over which team in the Wild Card?",
+    "options": [
+      "Dallas Cowboys",
+      "San Francisco 49ers",
+      "Philadelphia Eagles",
+      "Detroit Lions"
+    ],
+    "answer": "Dallas Cowboys",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Jordan Love threw how many TDs in the 2023 Wild Card win vs Dallas?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": "3",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The Packers lost in the 2023 Divisional Round to which team?",
+    "options": [
+      "San Francisco 49ers",
+      "Detroit Lions",
+      "Kansas City Chiefs",
+      "Baltimore Ravens"
+    ],
+    "answer": "San Francisco 49ers",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Lambeau Field's seating bowl is unique because it was built into what?",
+    "options": [
+      "A natural depression in the ground",
+      "A hillside",
+      "A former quarry",
+      "Flat land - nothing unique"
+    ],
+    "answer": "A natural depression in the ground",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The original City Stadium (before Lambeau Field) was located where?",
+    "options": [
+      "Near East High School in Green Bay",
+      "Downtown Green Bay",
+      "Next to current Lambeau",
+      "In Milwaukee"
+    ],
+    "answer": "Near East High School in Green Bay",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who holds the Packers record for most rushing yards in a single season?",
+    "options": [
+      "Ahman Green",
+      "Jim Taylor",
+      "Eddie Lacy",
+      "Ryan Grant"
+    ],
+    "answer": "Ahman Green",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What year did the Packers first play at Lambeau Field?",
+    "options": [
+      "1957",
+      "1961",
+      "1965",
+      "1953"
+    ],
+    "answer": "1957",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the Packers' first-round draft pick in 2023?",
+    "options": [
+      "Lukas Van Ness",
+      "Jordan Love",
+      "Devonte Wyatt",
+      "Quay Walker"
+    ],
+    "answer": "Lukas Van Ness",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Packers quarterback threw for 4,643 yards in 2011?",
+    "options": [
+      "Aaron Rodgers",
+      "Brett Favre",
+      "Don Majkowski",
+      "Lynn Dickey"
+    ],
+    "answer": "Aaron Rodgers",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who caught the famous 'Immaculate Deflection' TD in the 2015 NFC Divisional playoff?",
+    "options": [
+      "Jeff Janis",
+      "Randall Cobb",
+      "Jordy Nelson",
+      "James Jones"
+    ],
+    "answer": "Jeff Janis",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was Vince Lombardi's overall regular season record with the Packers?",
+    "options": [
+      "89-29-4",
+      "98-30-4",
+      "85-35-2",
+      "92-28-6"
+    ],
+    "answer": "89-29-4",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who did the Packers defeat in the first ever Super Bowl?",
+    "options": [
+      "Kansas City Chiefs",
+      "Oakland Raiders",
+      "New York Jets",
+      "Baltimore Colts"
+    ],
+    "answer": "Kansas City Chiefs",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Packers player was known as 'The Gray Ghost of Gonzaga'?",
+    "options": [
+      "Tony Canadeo",
+      "Clarke Hinkle",
+      "Don Hutson",
+      "Arnie Herber"
+    ],
+    "answer": "Tony Canadeo",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many consecutive home games did the Packers win from 1995 to 1998?",
+    "options": [
+      "25",
+      "29",
+      "20",
+      "33"
+    ],
+    "answer": "25",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who was the Packers' defensive coordinator during their Super Bowl XLV victory?",
+    "options": [
+      "Dom Capers",
+      "Bob Sanders",
+      "Ed Donatell",
+      "Mike Pettine"
+    ],
+    "answer": "Dom Capers",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Packers receiver had 1,519 receiving yards in 2014?",
+    "options": [
+      "Jordy Nelson",
+      "Randall Cobb",
+      "James Jones",
+      "Greg Jennings"
+    ],
+    "answer": "Jordy Nelson",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What year did the Packers add the ring of honor at Lambeau Field?",
+    "options": [
+      "2013",
+      "2010",
+      "2015",
+      "2008"
+    ],
+    "answer": "2013",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who returned the opening kickoff for a TD in Super Bowl XXXI?",
+    "options": [
+      "Desmond Howard",
+      "Antonio Freeman",
+      "Robert Brooks",
+      "Edgar Bennett"
+    ],
+    "answer": "Desmond Howard",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Packers coach had a 59-48-1 record from 2006 to 2013?",
+    "options": [
+      "Mike McCarthy",
+      "Mike Sherman",
+      "Ray Rhodes",
+      "Mike Holmgren"
+    ],
+    "answer": "Mike McCarthy",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who was the Packers' all-time leader in interceptions before being surpassed?",
+    "options": [
+      "Bobby Dillon",
+      "Herb Adderley",
+      "Willie Wood",
+      "Charles Woodson"
+    ],
+    "answer": "Bobby Dillon",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the seating capacity of Lambeau Field after the 2013 expansion?",
+    "options": [
+      "81,441",
+      "73,128",
+      "78,000",
+      "85,000"
+    ],
+    "answer": "81,441",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who caught Aaron Rodgers' first career touchdown pass?",
+    "options": [
+      "Greg Jennings",
+      "Donald Driver",
+      "Jordy Nelson",
+      "James Jones"
+    ],
+    "answer": "Greg Jennings",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In what year did Curly Lambeau found the Packers?",
+    "options": [
+      "1919",
+      "1921",
+      "1923",
+      "1917"
+    ],
+    "answer": "1919",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who was the Packers' starting running back in Super Bowl XLV?",
+    "options": [
+      "James Starks",
+      "Brandon Jackson",
+      "Ryan Grant",
+      "John Kuhn"
+    ],
+    "answer": "James Starks",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Packers player had 78.5 career sacks, a franchise record at the time?",
+    "options": [
+      "Kabeer Gbaja-Biamila",
+      "Reggie White",
+      "Tim Harris",
+      "Ezra Johnson"
+    ],
+    "answer": "Kabeer Gbaja-Biamila",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was the final score of the 1967 Ice Bowl?",
+    "options": [
+      "21-17",
+      "23-14",
+      "17-13",
+      "28-21"
+    ],
+    "answer": "21-17",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who served as Packers GM from 1991 to 2001?",
+    "options": [
+      "Ron Wolf",
+      "Ted Thompson",
+      "Brian Gutekunst",
+      "Tom Braatz"
+    ],
+    "answer": "Ron Wolf",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Packers receiver caught 112 passes in the 2020 season?",
+    "options": [
+      "Davante Adams",
+      "Allen Lazard",
+      "Marquez Valdes-Scantling",
+      "Equanimeous St. Brown"
+    ],
+    "answer": "Davante Adams",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who kicked the game-winning field goal in the 2003 OT playoff win vs Seattle?",
+    "options": [
+      "Ryan Longwell",
+      "Al Del Greco",
+      "Mason Crosby",
+      "Chris Jacke"
+    ],
+    "answer": "Ryan Longwell",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What year was the Lambeau Leap first performed?",
+    "options": [
+      "1993",
+      "1995",
+      "1991",
+      "1997"
+    ],
+    "answer": "1993",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the first Packers player to rush for 1,000 yards in a season?",
+    "options": [
+      "Jim Taylor",
+      "Tony Canadeo",
+      "Paul Hornung",
+      "Terdell Middleton"
+    ],
+    "answer": "Terdell Middleton",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many MVPs did Aaron Rodgers win during his Packers career?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "answer": "4",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which team did the Packers beat 55-14 in a 2014 NFC Divisional playoff?",
+    "options": [
+      "Dallas Cowboys",
+      "Seattle Seahawks",
+      "San Francisco 49ers",
+      "Minnesota Vikings"
+    ],
+    "answer": "Dallas Cowboys",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the Packers' head coach from 1959 to 1967?",
+    "options": [
+      "Vince Lombardi",
+      "Phil Bengtson",
+      "Curly Lambeau",
+      "Dan Devine"
+    ],
+    "answer": "Vince Lombardi",
+    "category": "Coaches",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What year did Brett Favre start his consecutive games streak with the Packers?",
+    "options": [
+      "1992",
+      "1993",
+      "1994",
+      "1991"
+    ],
+    "answer": "1992",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Packers linebacker was a 5-time All-Pro in the 1960s?",
+    "options": [
+      "Ray Nitschke",
+      "Dave Robinson",
+      "Lee Roy Caffey",
+      "Dan Currie"
+    ],
+    "answer": "Ray Nitschke",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who caught the game-tying Hail Mary against Arizona in the 2015 playoffs?",
+    "options": [
+      "Jeff Janis",
+      "Randall Cobb",
+      "Richard Rodgers",
+      "Davante Adams"
+    ],
+    "answer": "Jeff Janis",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was the original name of Lambeau Field when it opened?",
+    "options": [
+      "City Stadium",
+      "New City Stadium",
+      "Green Bay Stadium",
+      "Packers Field"
+    ],
+    "answer": "New City Stadium",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who led the Packers in rushing TDs in the 2020 season?",
+    "options": [
+      "Aaron Jones",
+      "Jamaal Williams",
+      "AJ Dillon",
+      "Tyler Ervin"
+    ],
+    "answer": "Aaron Jones",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many points did the Packers score in Super Bowl II?",
+    "options": [
+      "33",
+      "35",
+      "28",
+      "31"
+    ],
+    "answer": "33",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers cornerback had 9 interceptions in the 2010 season?",
+    "options": [
+      "Charles Woodson",
+      "Tramon Williams",
+      "Sam Shields",
+      "Al Harris"
+    ],
+    "answer": "Charles Woodson",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the Packers' offensive coordinator during the 2010 Super Bowl run?",
+    "options": [
+      "Joe Philbin",
+      "Tom Clements",
+      "Ben McAdoo",
+      "Edgar Bennett"
+    ],
+    "answer": "Joe Philbin",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What jersey number did Reggie White wear with the Packers?",
+    "options": [
+      "92",
+      "91",
+      "93",
+      "90"
+    ],
+    "answer": "92",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Packers player scored on a 99-yard fumble recovery in Super Bowl XXXI?",
+    "options": [
+      "No one scored 99 yards on a fumble in XXXI",
+      "Desmond Howard",
+      "Reggie White",
+      "LeRoy Butler"
+    ],
+    "answer": "No one scored 99 yards on a fumble in XXXI",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who was the last Packers player to wear number 4 before it was retired?",
+    "options": [
+      "Brett Favre",
+      "Don Hutson",
+      "Tony Canadeo",
+      "No one - it was always Favre's"
+    ],
+    "answer": "Brett Favre",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What year did the Packers win their first NFL championship?",
+    "options": [
+      "1929",
+      "1930",
+      "1931",
+      "1936"
+    ],
+    "answer": "1929",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was Green Bay's starting QB in the 2019 NFC Championship Game?",
+    "options": [
+      "Aaron Rodgers",
+      "Matt Flynn",
+      "DeShone Kizer",
+      "Tim Boyle"
+    ],
+    "answer": "Aaron Rodgers",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Packers tight end caught a game-winning Hail Mary vs Detroit in 2015?",
+    "options": [
+      "Richard Rodgers",
+      "Andrew Quarless",
+      "Jared Cook",
+      "Brandon Bostick"
+    ],
+    "answer": "Richard Rodgers",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many NFL championships did the Packers win under Curly Lambeau?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "answer": "6",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who was the Packers' second-round pick in 2017 who became a star RB?",
+    "options": [
+      "Aaron Jones",
+      "Josh Jones",
+      "Kevin King",
+      "Montravius Adams"
+    ],
+    "answer": "Aaron Jones",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the name of the Packers' fight song?",
+    "options": [
+      "Go! You Packers! Go!",
+      "Roll Out the Barrel",
+      "Green and Gold Forever",
+      "Bang the Drum"
+    ],
+    "answer": "Go! You Packers! Go!",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Packers WR set a franchise record with 18 TDs in 2020?",
+    "options": [
+      "Davante Adams",
+      "Allen Lazard",
+      "Marquez Valdes-Scantling",
+      "Sterling Sharpe"
+    ],
+    "answer": "Davante Adams",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who coached the Packers from 1999 to 2005?",
+    "options": [
+      "Mike Sherman",
+      "Ray Rhodes",
+      "Mike McCarthy",
+      "Mike Holmgren"
+    ],
+    "answer": "Mike Sherman",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Packers safety invented the Lambeau Leap?",
+    "options": [
+      "LeRoy Butler",
+      "Eugene Robinson",
+      "Darren Sharper",
+      "Mark Murphy"
+    ],
+    "answer": "LeRoy Butler",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who did the Packers draft with their first pick in the 2020 NFL Draft?",
+    "options": [
+      "Jordan Love",
+      "AJ Dillon",
+      "Josiah Deguara",
+      "Jon Runyan Jr."
+    ],
+    "answer": "Jordan Love",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many total Super Bowl titles have the Packers won?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "answer": "4",
+    "category": "Super Bowls",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Packers player was the NFL's all-time leading receiver when he retired in 1945?",
+    "options": [
+      "Don Hutson",
+      "Johnny Blood",
+      "Lavvie Dilweg",
+      "Cal Hubbard"
+    ],
+    "answer": "Don Hutson",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What division do the Packers play in?",
+    "options": [
+      "NFC North",
+      "NFC East",
+      "NFC West",
+      "NFC South"
+    ],
+    "answer": "NFC North",
+    "category": "History",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who was the opposing coach in the Ice Bowl?",
+    "options": [
+      "Tom Landry",
+      "Don Shula",
+      "George Allen",
+      "Bud Grant"
+    ],
+    "answer": "Tom Landry",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Packers lineman was a key part of the 'Lombardi Sweep'?",
+    "options": [
+      "Jerry Kramer",
+      "Fuzzy Thurston",
+      "Forrest Gregg",
+      "Bob Skoronski"
+    ],
+    "answer": "Jerry Kramer",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What year did the Packers lose the NFC Championship to the Seahawks after leading 19-7 in the 4th quarter?",
+    "options": [
+      "2014",
+      "2015",
+      "2016",
+      "2013"
+    ],
+    "answer": "2014",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who holds the Packers' career record for most field goals made?",
+    "options": [
+      "Mason Crosby",
+      "Ryan Longwell",
+      "Chris Jacke",
+      "Jan Stenerud"
+    ],
+    "answer": "Mason Crosby",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many shares were sold in the 2021-2022 Packers stock sale?",
+    "options": [
+      "Approximately 198,000",
+      "Approximately 100,000",
+      "Approximately 300,000",
+      "Approximately 50,000"
+    ],
+    "answer": "Approximately 198,000",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who was the Packers' first pick in the 2022 NFL Draft?",
+    "options": [
+      "Quay Walker",
+      "Devonte Wyatt",
+      "Christian Watson",
+      "Romeo Doubs"
+    ],
+    "answer": "Quay Walker",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What city did the Packers play some home games in until 1994?",
+    "options": [
+      "Milwaukee",
+      "Madison",
+      "Appleton",
+      "Oshkosh"
+    ],
+    "answer": "Milwaukee",
+    "category": "Stadiums",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who scored the Packers' first TD in Super Bowl I?",
+    "options": [
+      "Max McGee",
+      "Jim Taylor",
+      "Paul Hornung",
+      "Carroll Dale"
+    ],
+    "answer": "Max McGee",
+    "category": "Super Bowls",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Packers head coach had the worst record in franchise history?",
+    "options": [
+      "Gene Ronzani",
+      "Ray Rhodes",
+      "Dan Devine",
+      "Forrest Gregg"
+    ],
+    "answer": "Gene Ronzani",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who was the Packers' leading rusher in Super Bowl XXXI?",
+    "options": [
+      "Dorsey Levens",
+      "Edgar Bennett",
+      "Travis Jervey",
+      "William Henderson"
+    ],
+    "answer": "Dorsey Levens",
+    "category": "Super Bowls",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What year was Aaron Rodgers traded to the New York Jets?",
+    "options": [
+      "2023",
+      "2022",
+      "2024",
+      "2021"
+    ],
+    "answer": "2023",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who is the Packers' all-time leader in passing touchdowns?",
+    "options": [
+      "Brett Favre",
+      "Aaron Rodgers",
+      "Bart Starr",
+      "Lynn Dickey"
+    ],
+    "answer": "Aaron Rodgers",
+    "category": "Players",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Packers CB returned two interceptions for touchdowns in the 2010 NFC Championship?",
+    "options": [
+      "Tramon Williams",
+      "Charles Woodson",
+      "Sam Shields",
+      "Al Harris"
+    ],
+    "answer": "Tramon Williams",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many consecutive division titles did the Packers win from 2011 to 2014?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": "4",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the youngest head coach in Packers history when hired?",
+    "options": [
+      "Matt LaFleur",
+      "Vince Lombardi",
+      "Mike McCarthy",
+      "Curly Lambeau"
+    ],
+    "answer": "Matt LaFleur",
+    "category": "Coaches",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers player was nicknamed 'Minister of Defense'?",
+    "options": [
+      "Reggie White",
+      "Gilbert Brown",
+      "Sean Jones",
+      "Bryce Paup"
+    ],
+    "answer": "Reggie White",
+    "category": "Players",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was the capacity of old City Stadium where the Packers first played?",
+    "options": [
+      "About 25,000",
+      "About 15,000",
+      "About 35,000",
+      "About 50,000"
+    ],
+    "answer": "About 25,000",
+    "category": "Stadiums",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who caught Brett Favre's first career TD pass?",
+    "options": [
+      "Brett Favre (to himself)",
+      "Sterling Sharpe",
+      "Robert Brooks",
+      "Ed West"
+    ],
+    "answer": "Brett Favre (to himself)",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What year did the Packers move into the NFC North division?",
+    "options": [
+      "2002",
+      "2000",
+      "1998",
+      "2004"
+    ],
+    "answer": "2002",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the Packers' punter known for his long career from 1972 to 1983?",
+    "options": [
+      "David Beverly",
+      "Max McGee",
+      "Don Chandler",
+      "Donny Anderson"
+    ],
+    "answer": "David Beverly",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers coach led the team to three straight NFL titles in 1929-1931?",
+    "options": [
+      "Curly Lambeau",
+      "Lisle Blackbourn",
+      "Gene Ronzani",
+      "Scooter McLean"
+    ],
+    "answer": "Curly Lambeau",
+    "category": "Coaches",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many regular season wins did the 2011 Packers have before losing in the playoffs?",
+    "options": [
+      "15",
+      "14",
+      "13",
+      "16"
+    ],
+    "answer": "15",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the Packers' starting center during the Lombardi dynasty?",
+    "options": [
+      "Jim Ringo",
+      "Ken Bowman",
+      "Larry McCarren",
+      "Bill Curry"
+    ],
+    "answer": "Jim Ringo",
+    "category": "Players",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the Packers' all-time win-loss record approximately?",
+    "options": [
+      "Over 780 wins",
+      "Over 700 wins",
+      "Over 650 wins",
+      "Over 600 wins"
+    ],
+    "answer": "Over 780 wins",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who was the Packers' long-time equipment manager known as 'Dad'?",
+    "options": [
+      "Gerald 'Dad' Braisher",
+      "Bob Noel",
+      "Gordon 'Red' Batty",
+      "Tom Miller"
+    ],
+    "answer": "Gerald 'Dad' Braisher",
+    "category": "History",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Packers WR caught Jordan Love's first career regular season TD pass?",
+    "options": [
+      "Christian Watson",
+      "Romeo Doubs",
+      "Jayden Reed",
+      "Dontayvion Wicks"
+    ],
+    "answer": "Christian Watson",
+    "category": "Players",
+    "difficulty": "hard"
+  }
+]
